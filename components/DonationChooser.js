@@ -45,7 +45,7 @@ const countries={
       {icon:Car,title:"Donate Your Car",copy:<>Donate a Car Canada accepts vehicle donations for Christ’s Hands Centre. Free towing is provided in most areas across Canada, or you can drop off your vehicle to maximize your donation. Your car, truck, RV, boat, or motorcycle will either be recycled or sold at auction. Donate a Car Canada handles the details; after the donation is complete, you will receive a tax receipt.</>,cta:"DONATE A VEHICLE",href:"https://donatecar.ca/org/donate.php?charitypage=ChristsHandsCentre"},
     ],
     heroCopy:"You will be a Christ’s Hands Centre Hero when you contribute monthly toward the expenses of offering training and nutrition programs at Christ’s Hands: Skills-Training & Child-Development Centre, Kasangati, Uganda.",
-    heroNote:<>Contact our team at <a href="mailto:info@christshandscentre.org">info@christshandscentre.org</a> to set up monthly withdrawal from your Canadian financial institution to CHC’s account at Coast Capital Credit Union.</>,
+    heroNote:<>Contact our team at <a href="mailto:info@christhandscentre.org">info@christhandscentre.org</a> to set up monthly withdrawal from your Canadian financial institution to CHC’s account at Coast Capital Credit Union.</>,
     heroRestriction:"This support opportunity is available for withdrawals from Canadian financial institutions only.",
     nutrition:["$21 CA per month","$250 CA per year"],utilities:["$350 CA per month","$4,200 CA per year"],transport:"All program amounts include $400 CA per month for boda-boda transportation expenses of volunteer teachers to and from CHC.",programs:canadaPrograms
   },
@@ -57,13 +57,13 @@ const countries={
     notice:"USA-based donations can be made by online Zelle transfer or postal mail via check (both have 0% fee deducted), or by credit card via PayPal (2.2% deducted), but not via CanadaHelps.",
     options:[
       {icon:CreditCard,title:"Donate Online via PayPal",fee:"2.2% fee deducted",copy:"Secure credit card processing through PayPal.",paypalId:"5M8HTESCBYNKU",paypalPixel:"https://www.paypal.com/en_US/i/scr/pixel.gif"},
-      {icon:Lightning,title:"Donate by Zelle",fee:"0% fee",copy:<>Go to your bank’s website and search for Zelle transfers. Send your donation to <a href="mailto:info@christshandscentre.org">info@christshandscentre.org</a>. We will acknowledge your donation by return email.</>},
+      {icon:Lightning,title:"Donate by Zelle",fee:"0% fee",copy:<>Go to your bank’s website and search for Zelle transfers. Send your donation to <a href="mailto:info@christhandscentre.org">info@christhandscentre.org</a>. We will acknowledge your donation by return email.</>},
       {icon:FileText,title:"Donate by Check",fee:"0% fee",copy:<>Make check payable to <strong>“Christ’s Hands Centre”</strong> and mail to:<br/><br/><strong>Internet for Humanity<br/>1096 Verbena Drive<br/>Austin, TX 78750<br/>USA</strong></>},
       {icon:Gift,title:"Donor Advised Funds",copy:"Recommend a grant from your DAF to support Christ’s Hands Centre Society’s mission.",cta:"GIVE VIA DAF",href:"#donor-advised-fund"},
     ],
     footnote:"CanadaHelps is a separate CRA-registered Canadian Charity. Donations to CanadaHelps automatically receive CRA charitable-contribution tax receipts from CanadaHelps, not CHC, and are therefore not eligible for LOVEM Ministries IRS tax deduction.",
     heroCopy:"You will be a Christ’s Hands Centre Hero when you contribute monthly toward the expenses of offering training and nutrition programs at Christ’s Hands: Skills-Training & Child-Development Centre, Kasangati, Uganda.",
-    heroNote:<>Contact our team at <a href="mailto:info@christshandscentre.org">info@christshandscentre.org</a> to discuss recurring support.</>,
+    heroNote:<>Contact our team at <a href="mailto:info@christhandscentre.org">info@christhandscentre.org</a> to discuss recurring support.</>,
     nutrition:["$15 US per month","$180 US per year"],utilities:["$250 US per month","$3,000 US per year"],transport:"Program amounts include $300 US per month for boda-boda transportation expenses of volunteer teachers to and from CHC.",programs:usaPrograms
   }
 };

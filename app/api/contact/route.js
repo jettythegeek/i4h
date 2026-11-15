@@ -54,7 +54,7 @@ async function sendNotification({ name, email, organization, enquiryType, messag
     headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({
       from: process.env.CONTACT_FROM_EMAIL,
-      to: [process.env.CONTACT_TO_EMAIL || "Ntonomoreen@christshandsskill.org"],
+      to: [process.env.CONTACT_TO_EMAIL || "info@christhandscentre.org"],
       reply_to: email,
       subject: `Website enquiry: ${enquiryType}`,
       text: `Name: ${name}\nEmail: ${email}\nOrganization: ${organization || "Not provided"}\nEnquiry type: ${enquiryType}\n\n${message}`,

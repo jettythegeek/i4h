@@ -730,8 +730,8 @@ function renderBody(slug, posts, initialReportId) {
                   <dl>
                     <dt>Email</dt>
                     <dd>
-                      <a href="mailto:Ntonomoreen@christshandsskill.org">
-                        Ntonomoreen@christshandsskill.org
+                      <a href="mailto:info@christhandscentre.org">
+                        info@christhandscentre.org
                       </a>
                     </dd>
                   </dl>
@@ -762,8 +762,8 @@ function renderBody(slug, posts, initialReportId) {
                     </dd>
                     <dt>Email</dt>
                     <dd>
-                      <a href="mailto:Ntonomoreen@christshandsskill.org">
-                        Ntonomoreen@christshandsskill.org
+                      <a href="mailto:info@christhandscentre.org">
+                        info@christhandscentre.org
                       </a>
                     </dd>
                   </dl>
