@@ -1,22 +1,30 @@
 "use client";
 
 import { ArrowUpRight } from "@phosphor-icons/react";
+import { useState } from "react";
 
 export default function ContactForm() {
-  function submitEnquiry(event) {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const subject = `Website enquiry: ${data.get("enquiryType")}`;
-    const body = [
-      `Name: ${data.get("name")}`,
-      `Email: ${data.get("email")}`,
-      `Organization: ${data.get("organization") || "Not provided"}`,
-      `Enquiry type: ${data.get("enquiryType")}`,
-      "",
-      data.get("message"),
-    ].join("\n");
+  const [status, setStatus] = useState({ type: "idle", message: "" });
 
-    window.location.href = `mailto:Ntonomoreen@christshandsskill.org?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  async function submitEnquiry(event) {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    setStatus({ type: "submitting", message: "Sending your enquiry…" });
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(Object.fromEntries(data.entries())),
+      });
+      const payload = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(payload.error || "We could not send your enquiry.");
+      form.reset();
+      setStatus({ type: "success", message: "Thank you. Your enquiry has been received and our team will follow up." });
+    } catch (error) {
+      setStatus({ type: "error", message: `${error.message} Please try again or email Ntonomoreen@christshandsskill.org.` });
+    }
   }
 
   return (
@@ -62,15 +70,20 @@ export default function ContactForm() {
           <span>Message *</span>
           <textarea id="contact-message" name="message" rows="7" required />
         </label>
+        <label className="contact-honeypot" aria-hidden="true">
+          <span>Website</span>
+          <input name="website" tabIndex={-1} autoComplete="off" />
+        </label>
       </div>
 
-      <button className="contact-submit" type="submit">
-        Send enquiry
+      <button className="contact-submit" type="submit" disabled={status.type === "submitting"}>
+        {status.type === "submitting" ? "Sending…" : "Send enquiry"}
         <ArrowUpRight size={15} weight="bold" />
       </button>
+      {status.message && <p className={`contact-form-status ${status.type}`} role="status">{status.message}</p>}
       <small className="contact-privacy-note">
         Fields marked * are required. We use your details only to reply to this
-        enquiry. Submitting opens your email application.
+        enquiry. Your message is sent directly to Christ’s Hands Centre.
       </small>
     </form>
   );

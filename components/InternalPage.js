@@ -113,7 +113,7 @@ const sectionTabs = {
     { label: "What we prioritize", href: "#priorities" },
   ],
   partner: [
-    { label: "Partner with us", href: "/partner" },
+    { label: "Partner with us", href: "/contact" },
     { label: "Donate", href: "/donate" },
   ],
   donate: [
@@ -178,7 +178,7 @@ export default async function InternalPage({ slug, initialReportId = null }) {
         </section>
       ) : (
         <section className="page-hero">
-          <Image src={p.image} alt="" fill priority className="cover" />
+          <Image src={p.image} alt={`${p.title} — Christ’s Hands Centre`} fill priority className="cover" />
           <div className="page-hero-shade" />
           <div className="wrap page-hero-copy">
             <span className="eyebrow">{p.eyebrow}</span>
@@ -202,7 +202,7 @@ function renderBody(slug, posts, initialReportId) {
           <section className="section paper" id="mission">
             <div className="wrap">
               <div className="section-lead">
-                <h2>Mission Vision, &amp; Values</h2>
+                <h2>Mission, Vision &amp; Values</h2>
                 <p>Goals</p>
               </div>
               <div className="card-grid three">
@@ -306,7 +306,7 @@ function renderBody(slug, posts, initialReportId) {
                   </p>
                 </Info>
                 <Info title="Tabula Robert">
-                  <strong>Vice, Chairperson</strong>
+                  <strong>Vice Chairperson</strong>
                   <p>
                     Robert was born in Nawangisa, Iganga District, Uganda, 1989.
                     He graduated Jinja Senior Secondary high school, 2006,
@@ -365,12 +365,12 @@ function renderBody(slug, posts, initialReportId) {
                 </Info>
                 <Info title="Out-of-school youth">
                   Out-of-school youth gain free, hands-on training in ICT,
-                  tailoring, baking, welding, hair barbering, and soap making,
-                  plus entrepreneurship skills to turn learning into employment
-                  or small businesses.
+                  tailoring, baking, welding, hair and barbering, bar and liquid
+                  soap making, and notebook making, plus entrepreneurship skills
+                  to turn learning into employment or small businesses.
                 </Info>
                 <Info title="Children">
-                  CHC set up the dedicated ‘ Ocean of Knowledge school’, where
+                  CHC set up the dedicated Ocean of Knowledge Registered Primary School, where
                   children receive safe childcare, early education, and daily
                   meals, helping them stay nourished and ready to learn, while
                   their parents receive skills training.
@@ -414,7 +414,7 @@ function renderBody(slug, posts, initialReportId) {
                   </p>
                   <p>
                     Programs include tailoring and fashion design, baking and
-                    confectionery, soap making, metal fabrication, notebook
+                    confectionery, bar and liquid soap making, metal fabrication, notebook
                     production, hair and barbering, and information technology.
                     These skills are paired with entrepreneurship, budgeting,
                     and financial literacy so graduates can move from training
@@ -522,9 +522,8 @@ function renderBody(slug, posts, initialReportId) {
               <div className="section-lead">
                 <h2>Impact to date</h2>
                 <p>
-                  With 782 graduates from 2025, 342 students currently enrolled,
-                  and 98% of spending going to programs, CHC is transforming the
-                  lives of vulnerable women and youth in rural Uganda.
+                  Measured outcomes show how integrated skills, nutrition,
+                  childcare, and family support create lasting change.
                 </p>
               </div>
               <ImpactStats />
@@ -538,7 +537,7 @@ function renderBody(slug, posts, initialReportId) {
             <p>Christ’s Hands Centre Society</p>
             <p>Charity registration No: 79734 2367 RR0001</p>
             <p>
-              Christ’s hands Centre is accountable to its Canadian and
+              Christ’s Hands Centre is accountable to its Canadian and
               international donors. For grant-level reporting or a due-diligence
               conversation, please contact our team directly.
             </p>
@@ -655,7 +654,7 @@ function renderBody(slug, posts, initialReportId) {
               </div>
               <GivingLadder />
               <div className="center">
-                <Button href="#give">GIVE MONTHLY</Button>
+                <Button href="/donate#give">GIVE MONTHLY</Button>
               </div>
             </div>
           </section>
@@ -695,7 +694,7 @@ function renderBody(slug, posts, initialReportId) {
               </div>
               <GivingLadder />
               <div className="center">
-                <Button href="#give">DONATE NOW</Button>
+                <Button href="/donate#give">DONATE NOW</Button>
               </div>
             </div>
           </section>
@@ -784,7 +783,7 @@ function renderBody(slug, posts, initialReportId) {
                   <Button href="/donate" tone="light">
                     Donate
                   </Button>
-                  <Button href="/partner">Partner with us</Button>
+                  <Button href="/contact">Partner with us</Button>
                 </div>
               </div>
             </div>
@@ -967,6 +966,7 @@ function ImageSection({
   flip,
   brand,
   imageClass = "",
+  imageAlt = "Christ’s Hands Centre program participants in Uganda",
   children,
 }) {
   return (
@@ -976,7 +976,7 @@ function ImageSection({
     >
       <div className={`wrap split ${flip ? "flip" : ""}`}>
         <div className={`photo ${imageClass}`}>
-          <Image src={image} alt="" fill className="cover" />
+          <Image src={image} alt={imageAlt} fill className="cover" />
         </div>
         <div className="split-copy">
           <h2>{title}</h2>
@@ -1008,7 +1008,7 @@ function ProgramGrid() {
           key={p.slug}
         >
           <div className="program-image">
-            <Image src={p.image} alt="" fill className="cover" />
+            <Image src={p.image} alt={`${p.title} participants`} fill className="cover" />
           </div>
           <div>
             <span>Since: {p.since}</span>

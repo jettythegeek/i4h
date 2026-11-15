@@ -128,7 +128,7 @@ export default async function Home() {
           background="sand"
         >
           <p>
-            Christ’s Hands’s Centre Society is an international Canadian Charity
+            Christ’s Hands Centre Society is an international Canadian charity
             founded in 2024 in response to the tragic suffering (and death by
             suicide) among women and children in Kasangati, rural Uganda –
             vulnerable families facing extreme poverty, hunger, lack of
@@ -214,7 +214,7 @@ export default async function Home() {
             <div>
               <h2>Impact and Accountability</h2>
               <p>
-                Christ’s hands Centre publishes annual and impact reports to
+                Christ’s Hands Centre publishes annual and impact reports to
                 share our progress, document our stewardship of donor funds, and
                 hold ourselves accountable to the communities we serve. We are
                 committed to transparency in all that we do.
@@ -226,7 +226,7 @@ export default async function Home() {
             <div className="photo">
               <Image
                 src="/images/chs/home-accountability.jpeg"
-                alt=""
+                alt="Christ’s Hands Centre staff and community members"
                 fill
                 className="cover"
               />
@@ -249,7 +249,7 @@ export default async function Home() {
                   <div className="story-image">
                     <Image
                       src={post.image}
-                      alt={post.imageAlt || ""}
+                      alt={post.imageAlt || post.title}
                       fill
                       className="cover"
                     />
@@ -278,7 +278,7 @@ function Split({ image, title, background, white, children }) {
     <section className={`section ${background} ${white ? "white-text" : ""}`}>
       <div className="wrap split">
         <div className="photo">
-          <Image src={image} alt="" fill className="cover" />
+          <Image src={image} alt={`${title} at Christ’s Hands Centre`} fill className="cover" />
         </div>
         <div className="split-copy">
           <h2>{title}</h2>
