@@ -88,9 +88,6 @@ export default async function Home() {
                 and children to move beyond crisis toward stable, self-reliant
                 lives.
               </p>
-              <Button href="/programs" tone="light">
-                EXPLORE OUR PROGRAMS
-              </Button>
             </div>
             <div className="issues">
               <article>
@@ -122,6 +119,11 @@ export default async function Home() {
                   after completion
                 </p>
               </article>
+            </div>
+            <div className="center">
+              <Button href="/programs" tone="light">
+                EXPLORE OUR PROGRAMS
+              </Button>
             </div>
           </div>
         </section>
