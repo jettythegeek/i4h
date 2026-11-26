@@ -654,7 +654,9 @@ function renderBody(slug, posts, initialReportId) {
               </div>
               <GivingLadder />
               <div className="center">
-                <Button href="/donate#give">GIVE MONTHLY</Button>
+                <Button href="https://www.canadahelps.org/en/dn/143189">
+                  GIVE MONTHLY
+                </Button>
               </div>
             </div>
           </section>
@@ -694,7 +696,9 @@ function renderBody(slug, posts, initialReportId) {
               </div>
               <GivingLadder />
               <div className="center">
-                <Button href="/donate#give">DONATE NOW</Button>
+                <Button href="https://www.canadahelps.org/en/dn/143189">
+                  DONATE NOW
+                </Button>
               </div>
             </div>
           </section>
