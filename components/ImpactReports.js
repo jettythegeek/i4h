@@ -20,13 +20,6 @@ const reports = [
     description:
       "A transparent account of our work, stewardship, organizational progress, and results during 2025.",
   },
-  {
-    id: "gifts-of-securities-form",
-    title: "Gifts of Securities Form",
-    filename: "CHC_Gifts_of_Securities_Form.pdf",
-    description:
-      "A fillable form for donors who wish to support Christ’s Hands Centre with a gift of appreciated securities.",
-  },
 ];
 
 export default function ImpactReports({ initialReportId = null }) {

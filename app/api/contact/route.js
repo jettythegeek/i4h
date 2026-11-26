@@ -11,6 +11,8 @@ const enquiryTypes = new Set([
   "Something else",
 ]);
 
+const contactRecipient = "info@christhandscentre.org";
+
 function clean(value, maxLength) {
   return String(value || "").replace(/[\r\n\t]+/g, " ").trim().slice(0, maxLength);
 }
@@ -48,13 +50,15 @@ async function saveEnquiry(entry) {
 }
 
 async function sendNotification({ name, email, organization, enquiryType, message }) {
-  if (!process.env.RESEND_API_KEY || !process.env.CONTACT_FROM_EMAIL) return;
+  if (!process.env.RESEND_API_KEY || !process.env.CONTACT_FROM_EMAIL) {
+    throw new Error("Contact email delivery is not configured.");
+  }
   const response = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({
       from: process.env.CONTACT_FROM_EMAIL,
-      to: [process.env.CONTACT_TO_EMAIL || "info@christhandscentre.org"],
+      to: [contactRecipient],
       reply_to: email,
       subject: `Website enquiry: ${enquiryType}`,
       text: `Name: ${name}\nEmail: ${email}\nOrganization: ${organization || "Not provided"}\nEnquiry type: ${enquiryType}\n\n${message}`,
@@ -81,15 +85,15 @@ export async function POST(request) {
   const submittedAt = new Date().toISOString();
   const entry = JSON.stringify({ submittedAt, name, email, organization, enquiryType, message });
   try {
-    await saveEnquiry(entry);
+    await sendNotification({ name, email, organization, enquiryType, message });
   } catch (error) {
-    console.error("Unable to capture contact enquiry.", error);
+    console.error("Unable to email contact enquiry.", error);
     return jsonError("We could not send your enquiry right now.", 503);
   }
   try {
-    await sendNotification({ name, email, organization, enquiryType, message });
+    await saveEnquiry(entry);
   } catch (error) {
-    console.error("Contact enquiry was saved, but its email notification failed.", error);
+    console.error("Contact enquiry was emailed, but could not be saved to the enquiry log.", error);
   }
   return Response.json({ ok: true }, { headers: { "Cache-Control": "no-store" } });
 }

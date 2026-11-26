@@ -19,11 +19,6 @@ const reports = {
     mailchimpAction:
       "https://christshandscentre.us18.list-manage.com/subscribe/post?u=4e94255d48ee02dcf4790666e&id=3d9107742a&f_id=00cab1e6f0",
   },
-  "gifts-of-securities-form": {
-    title: "Gifts of Securities Form",
-    source: "chc-gifts-of-securities-form.pdf",
-    download: "CHC_Gifts_of_Securities_Form.pdf",
-  },
 };
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
