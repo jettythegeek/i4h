@@ -36,7 +36,7 @@ export default function GivingDetailPage({type}) {
     <section className="section paper giving-detail-content"><div className="wrap">
       <Link className="giving-back" href="/donate"><ArrowLeft size={18} weight="bold"/> Back to donation options</Link>
       <div className="giving-detail-cards">{page.cards.map(([Icon,title,copy])=><article key={title}><span><Icon size={32} weight="duotone"/></span><h2>{title}</h2><p>{copy}</p></article>)}</div>
-      <div className="giving-detail-contact"><div><p className="eyebrow">READY TO GIVE?</p><h2>Let&apos;s make your lasting impact possible.</h2></div><a className="button brand" href="mailto:info@christhandscentre.org">CONTACT US <ArrowUpRight size={15} weight="bold"/></a></div>
+      <div className="giving-detail-contact"><div><p className="eyebrow">READY TO GIVE?</p><h2>Let&apos;s make your lasting impact possible.</h2></div><a className="button brand" href="mailto:info@christshandscentre.org">CONTACT US <ArrowUpRight size={15} weight="bold"/></a></div>
     </div></section>
   </main>;
 }

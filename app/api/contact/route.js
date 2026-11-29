@@ -11,8 +11,6 @@ const enquiryTypes = new Set([
   "Something else",
 ]);
 
-const contactRecipient = "info@christhandscentre.org";
-
 function clean(value, maxLength) {
   return String(value || "").replace(/[\r\n\t]+/g, " ").trim().slice(0, maxLength);
 }
@@ -50,22 +48,33 @@ async function saveEnquiry(entry) {
 }
 
 async function sendNotification({ name, email, organization, enquiryType, message }) {
-  if (!process.env.RESEND_API_KEY || !process.env.CONTACT_FROM_EMAIL) {
+  const apiKey = process.env.RESEND_API_KEY;
+  const from = process.env.CONTACT_FROM_EMAIL;
+  const recipients = (process.env.CONTACT_TO_EMAIL || "")
+    .split(",")
+    .map((recipient) => recipient.trim())
+    .filter(Boolean);
+
+  if (!apiKey || !from || recipients.length === 0) {
     throw new Error("Contact email delivery is not configured.");
   }
+
   const response = await fetch("https://api.resend.com/emails", {
     method: "POST",
-    headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+    headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
     body: JSON.stringify({
-      from: process.env.CONTACT_FROM_EMAIL,
-      to: [contactRecipient],
+      from,
+      to: recipients,
       reply_to: email,
       subject: `Website enquiry: ${enquiryType}`,
       text: `Name: ${name}\nEmail: ${email}\nOrganization: ${organization || "Not provided"}\nEnquiry type: ${enquiryType}\n\n${message}`,
     }),
     cache: "no-store",
   });
-  if (!response.ok) throw new Error(`Email notification failed with ${response.status}.`);
+  if (!response.ok) {
+    const details = await response.text();
+    throw new Error(`Email notification failed with ${response.status}: ${details.slice(0, 500)}`);
+  }
 }
 
 export async function POST(request) {

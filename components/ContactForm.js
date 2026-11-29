@@ -23,7 +23,7 @@ export default function ContactForm() {
       form.reset();
       setStatus({ type: "success", message: "Thank you. Your enquiry has been received and our team will follow up." });
     } catch (error) {
-      setStatus({ type: "error", message: `${error.message} Please try again or email info@christhandscentre.org.` });
+      setStatus({ type: "error", message: `${error.message} Please try again or email info@christshandscentre.org.` });
     }
   }
 

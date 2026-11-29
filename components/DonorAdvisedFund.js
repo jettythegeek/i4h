@@ -161,8 +161,8 @@ export default function DonorAdvisedFund() {
                     <div>
                       <dt>Contact email</dt>
                       <dd>
-                        <a href="mailto:info@christhandscentre.org">
-                          info@christhandscentre.org
+                        <a href="mailto:info@christshandscentre.org">
+                          info@christshandscentre.org
                         </a>
                       </dd>
                     </div>
@@ -355,8 +355,8 @@ export default function DonorAdvisedFund() {
                 <div>
                   <dt>Contact email</dt>
                   <dd>
-                    <a href="mailto:info@christhandscentre.org">
-                      info@christhandscentre.org
+                    <a href="mailto:info@christshandscentre.org">
+                      info@christshandscentre.org
                     </a>
                   </dd>
                 </div>

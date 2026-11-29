@@ -27,7 +27,7 @@ export default function Footer() {
         <div className="footer-contact">
           <div className="contact-head">
             <h2>Contact Info</h2>
-            <a href="mailto:info@christhandscentre.org">info@christhandscentre.org</a>
+            <a href="mailto:info@christshandscentre.org">info@christshandscentre.org</a>
           </div>
           <div className="contact-grid">
             <div>
