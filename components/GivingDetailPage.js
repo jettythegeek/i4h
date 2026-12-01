@@ -24,8 +24,10 @@ const details = {
   },
 };
 
-export default function GivingDetailPage({type}) {
-  const page = details[type];
+export default function GivingDetailPage({type, content}) {
+  const fallback = details[type];
+  const icons = fallback.cards.map(([Icon]) => Icon);
+  const page = content ? { ...fallback, ...content, cards: (content.cards || fallback.cards).map((card, index) => [icons[index], card.title, card.text]) } : fallback;
   return <main className="giving-detail-main">
     <section className="giving-detail-hero">
       <div className="wrap giving-detail-hero-grid">
@@ -34,9 +36,9 @@ export default function GivingDetailPage({type}) {
       </div>
     </section>
     <section className="section paper giving-detail-content"><div className="wrap">
-      <Link className="giving-back" href="/donate"><ArrowLeft size={18} weight="bold"/> Back to donation options</Link>
+      <Link className="giving-back" href="/donate"><ArrowLeft size={18} weight="bold"/> {content?.backLabel || "Back to donation options"}</Link>
       <div className="giving-detail-cards">{page.cards.map(([Icon,title,copy])=><article key={title}><span><Icon size={32} weight="duotone"/></span><h2>{title}</h2><p>{copy}</p></article>)}</div>
-      <div className="giving-detail-contact"><div><p className="eyebrow">READY TO GIVE?</p><h2>Let&apos;s make your lasting impact possible.</h2></div><a className="button brand" href="mailto:info@christshandscentre.org">CONTACT US <ArrowUpRight size={15} weight="bold"/></a></div>
+      <div className="giving-detail-contact"><div><p className="eyebrow">{content?.contactLabel || "READY TO GIVE?"}</p><h2>{content?.contactTitle || "Let’s make your lasting impact possible."}</h2></div><a className="button brand" href={content?.contactButton?.href || "mailto:info@christshandscentre.org"}>{content?.contactButton?.label || "CONTACT US"} <ArrowUpRight size={15} weight="bold"/></a></div>
     </div></section>
   </main>;
 }

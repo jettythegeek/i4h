@@ -9,10 +9,12 @@ export async function POST(request) {
   try {
     const { isValidSignature, body } = await parseBody(request, secret, true);
     if (!isValidSignature) return NextResponse.json({ message: "Invalid signature" }, { status: 401 });
-    if (body?._type !== "post") return NextResponse.json({ message: "Ignored document type" });
+    const supportedTypes = new Set(["post", "homePage", "standardPage", "program", "givingPage", "siteSettings"]);
+    if (!supportedTypes.has(body?._type)) return NextResponse.json({ message: "Ignored document type" });
 
-    revalidateTag("post", "max");
-    if (body.slug) revalidateTag(`post:${body.slug}`, "max");
+    revalidateTag(body._type, "max");
+    if (body._type === "post") revalidateTag("post", "max");
+    if (body.slug) revalidateTag(`${body._type}:${body.slug}`, "max");
     return NextResponse.json({ revalidated: true });
   } catch (error) {
     return NextResponse.json({ message: error instanceof Error ? error.message : "Unable to revalidate" }, { status: 500 });

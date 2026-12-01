@@ -1,33 +1,32 @@
 import Image from "next/image";
 import Link from "next/link";
 import NewsletterForm from "./NewsletterForm";
+import { getSiteSettings } from "@/lib/sanity";
 
-export default function Footer() {
+export default async function Footer() {
+  const settings = await getSiteSettings();
   return (
     <footer className="site-footer">
       <div className="footer-body wrap">
         <div className="footer-brand">
-          <Image src="/images/chs/logo.png" alt="Christ’s Hands Centre" width={420} height={180} />
-          <h2>Our Mission</h2>
-          <p>To empower vulnerable women, single mothers, and youth in Uganda through vocational skills training, education, nutrition, childcare, and psychosocial support, enabling families to achieve self-reliance and long-term stability.</p>
-          <small>Charity registration No: 79734 2367 RR0001</small>
+          <Image src={settings?.logo || "/images/chs/logo.png"} alt={settings?.siteTitle || "Christ’s Hands Centre"} width={420} height={180} />
+          <h2>{settings?.missionTitle || "Our Mission"}</h2>
+          <p>{settings?.mission || "To empower vulnerable women, single mothers, and youth in Uganda through vocational skills training, education, nutrition, childcare, and psychosocial support, enabling families to achieve self-reliance and long-term stability."}</p>
+          <small>Charity registration No: {settings?.charityNumber || "79734 2367 RR0001"}</small>
         </div>
         <nav className="footer-links" aria-label="Footer">
           <h2>Quick Links</h2>
-          <ul>
-            <li><Link href="/about">About Us</Link></li>
-            <li><Link href="/what-we-do">What We Do</Link></li>
-            <li><Link href="/programs">Programs</Link></li>
-            <li><Link href="/impact">Impact</Link></li>
-            <li><Link href="/partner">Partner With Us</Link></li>
-            <li><Link href="/donate">Donate</Link></li>
-            <li><Link href="/contact">Contact Us</Link></li>
-          </ul>
+          <ul>{(settings?.footerLinks || [
+            { label: "About Us", href: "/about" }, { label: "What We Do", href: "/what-we-do" },
+            { label: "Programs", href: "/programs" }, { label: "Impact", href: "/impact" },
+            { label: "Partner With Us", href: "/partner" }, { label: "Donate", href: "/donate" },
+            { label: "Contact Us", href: "/contact" },
+          ]).map(link => <li key={link.href}><Link href={link.href}>{link.label}</Link></li>)}</ul>
         </nav>
         <div className="footer-contact">
           <div className="contact-head">
             <h2>Contact Info</h2>
-            <a href="mailto:info@christshandscentre.org">info@christshandscentre.org</a>
+            <a href={`mailto:${settings?.email || "info@christshandscentre.org"}`}>{settings?.email || "info@christshandscentre.org"}</a>
           </div>
           <div className="contact-grid">
             <div>
@@ -55,7 +54,7 @@ export default function Footer() {
       </div>
       <div className="legal">
         <div className="wrap">
-          <p>© Copyright 2026 Christ’s Hands Centre Society. All Rights Reserved.</p>
+          <p>{settings?.copyright || "© Copyright 2026 Christ’s Hands Centre Society. All Rights Reserved."}</p>
           <nav aria-label="Legal">
             <Link href="/privacy-policy">Privacy notice</Link>
             <Link href="/terms-of-service">Terms of use</Link>

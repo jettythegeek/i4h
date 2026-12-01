@@ -68,6 +68,15 @@ const countries={
   }
 };
 
+const copyKey = value => `donation-${value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").split("-").slice(0, 8).join("-") || "content"}`;
+const excludedKeys = new Set(["href", "paypalId", "paypalPixel"]);
+function localize(value, copyValues, property = "") {
+  if (typeof value === "string" && !excludedKeys.has(property)) return copyValues?.[copyKey(value)] ?? value;
+  if (Array.isArray(value)) return value.map(item => localize(item, copyValues));
+  if (value && typeof value === "object" && !value.$$typeof) return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, localize(item, copyValues, key)]));
+  return value;
+}
+
 function GivingOption({option}){const Icon=option.icon;const external=option.href?.startsWith("http");return <article className="giving-option"><span className="giving-option-icon"><Icon size={22} weight="duotone"/></span><div className="giving-option-heading"><h4>{option.title}</h4>{option.fee&&<span>{option.fee}</span>}</div><div className="giving-option-copy">{option.copy}</div>{option.paypalId&&<form className="paypal-donation-form" action="https://www.paypal.com/donate" method="post" target="_top"><input type="hidden" name="hosted_button_id" value={option.paypalId}/><button className="giving-option-link" type="submit">DONATE WITH PAYPAL<ArrowUpRight size={15} weight="bold"/></button><img alt="" src={option.paypalPixel} width="1" height="1"/></form>}{option.cta&&<a className="giving-option-link" href={option.href} {...(external?{target:"_blank",rel:"noopener noreferrer"}:{})}>{option.cta}<ArrowUpRight size={15} weight="bold"/></a>}</article>}
 
 function Sponsorship({country}){
@@ -82,10 +91,11 @@ function Sponsorship({country}){
   </div>
 }
 
-export default function DonationChooser(){
-  const [active,setActive]=useState(null);const activeCountry=active?countries[active]:null;
-  return <section className="section paper donation-chooser-section" id="give"><div className="wrap donation-chooser"><span className="eyebrow">Make a Difference</span><h2>Every Donation Matters</h2><p className="donation-lead">Contributions from Canada or USA donors are eligible for CRA or IRS charitable contribution receipts respectively. Cumulative donations of $20.00 (CAD or USD) or more per year will receive a charitable donation receipt in February of the next year.</p><h3 className="donation-click-title">Click Below to Donate</h3>
-    <div className={`donation-country-grid${active?" has-open":""}`}>{Object.entries(countries).map(([key,country])=>{const open=active===key;const Flag=country.Flag;return <div className={`donation-country-item${open?" open":""}`} key={key}><button type="button" aria-expanded={open} aria-controls={`giving-panel-${key}`} onClick={()=>setActive(open?null:key)}><span className="donation-country-name"><Flag/><strong>{country.name}</strong></span><span className="donation-country-description">{country.description}</span><span className="donation-country-toggle">{open?"Hide giving options":"Show giving options"}<CaretDown size={20} weight="bold"/></span></button></div>})}
+export default function DonationChooser({copyValues}){
+  const localizedCountries=localize(countries,copyValues);const text=value=>copyValues?.[copyKey(value)]??value;
+  const [active,setActive]=useState(null);const activeCountry=active?localizedCountries[active]:null;
+  return <section className="section paper donation-chooser-section" id="give"><div className="wrap donation-chooser"><span className="eyebrow">{text("Make a Difference")}</span><h2>{text("Every Donation Matters")}</h2><p className="donation-lead">{text("Contributions from Canada or USA donors are eligible for CRA or IRS charitable contribution receipts respectively. Cumulative donations of $20.00 (CAD or USD) or more per year will receive a charitable donation receipt in February of the next year.")}</p><h3 className="donation-click-title">{text("Click Below to Donate")}</h3>
+    <div className={`donation-country-grid${active?" has-open":""}`}>{Object.entries(localizedCountries).map(([key,country])=>{const open=active===key;const Flag=country.Flag;return <div className={`donation-country-item${open?" open":""}`} key={key}><button type="button" aria-expanded={open} aria-controls={`giving-panel-${key}`} onClick={()=>setActive(open?null:key)}><span className="donation-country-name"><Flag/><strong>{country.name}</strong></span><span className="donation-country-description">{country.description}</span><span className="donation-country-toggle">{open?text("Hide giving options"):text("Show giving options")}<CaretDown size={20} weight="bold"/></span></button></div>})}
       {activeCountry&&<div className="donation-country-panel" id={`giving-panel-${active}`}><h3>{activeCountry.title}</h3><p className="giving-panel-intro">{activeCountry.legal}</p><h4 className="registration-title">{activeCountry.registrationTitle}</h4><p className="registration-number">{activeCountry.registration}</p>{activeCountry.taxCopy&&<p className="giving-panel-intro">{activeCountry.taxCopy}</p>}{activeCountry.notice&&<p className="giving-notice"><strong>Important:</strong> {activeCountry.notice}</p>}<h3 className="giving-section-title">{active==="ca"?"Online Donation Options":"Donation Options"}</h3><div className="giving-option-list">{activeCountry.options.map((option,index)=><div className="giving-option-slot" key={option.title}>{active==="ca"&&index===2&&<h3 className="giving-section-title giving-section-break">Other Ways to Give</h3>}<GivingOption option={option}/></div>)}</div>{activeCountry.footnote&&<p className="giving-footnote"><strong>Note:</strong> {activeCountry.footnote}</p>}<Sponsorship country={activeCountry}/></div>}
     </div>
   </div></section>

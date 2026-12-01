@@ -1,0 +1,42 @@
+import { defineArrayMember, defineField, defineType } from "sanity";
+
+const imageField = (name, title) => defineField({ name, title, type: "image", options: { hotspot: true }, fields: [defineField({ name: "alt", title: "Alternative text", type: "string" })] });
+
+export const homePageType = defineType({
+  name: "homePage",
+  title: "Home page",
+  type: "document",
+  fields: [
+    defineField({ name: "seo", title: "SEO", type: "seo" }),
+    defineField({ name: "heroTitle", title: "Hero heading", type: "text", rows: 3, validation: rule => rule.required() }),
+    defineField({ name: "heroText", title: "Hero text", type: "text", rows: 4 }),
+    imageField("heroImage", "Hero image"),
+    defineField({ name: "heroCardTitle", title: "Hero card heading", type: "string" }),
+    defineField({ name: "heroCardText", title: "Hero card text", type: "text", rows: 3 }),
+    defineField({ name: "heroCardLink", title: "Hero card button", type: "siteLink" }),
+    defineField({ name: "impactTitle", title: "Impact heading", type: "string" }),
+    defineField({ name: "stats", title: "Impact statistics", type: "array", of: [defineArrayMember({ type: "object", name: "stat", fields: [defineField({ name: "value", type: "string", title: "Value" }), defineField({ name: "title", type: "string", title: "Description" }), defineField({ name: "detail", type: "string", title: "Additional detail" })], preview: { select: { title: "value", subtitle: "title" } } })] }),
+    defineField({ name: "approachTitle", title: "Approach heading", type: "text", rows: 2 }),
+    defineField({ name: "approachText", title: "Approach introduction", type: "text", rows: 4 }),
+    defineField({ name: "approachItems", title: "Approach items", type: "array", of: [defineArrayMember({ type: "object", name: "approachItem", fields: [defineField({ name: "title", type: "string", title: "Heading" }), defineField({ name: "text", type: "text", title: "Text", rows: 4 })] })] }),
+    defineField({ name: "whoTitle", title: "Who we are heading", type: "string" }),
+    defineField({ name: "whoBody", title: "Who we are content", type: "richText" }),
+    imageField("whoImage", "Who we are image"),
+    defineField({ name: "whoLink", title: "Who we are link", type: "siteLink" }),
+    defineField({ name: "workTitle", title: "Our work heading", type: "string" }),
+    defineField({ name: "workBody", title: "Our work content", type: "richText" }),
+    imageField("workImage", "Our work image"),
+    defineField({ name: "workLink", title: "Our work button", type: "siteLink" }),
+    defineField({ name: "fundingEyebrow", title: "Funding label", type: "string" }),
+    defineField({ name: "fundingTitle", title: "Funding heading", type: "string" }),
+    defineField({ name: "fundingText", title: "Funding text", type: "text", rows: 4 }),
+    defineField({ name: "fundingLink", title: "Funding button", type: "siteLink" }),
+    defineField({ name: "accountabilityTitle", title: "Accountability heading", type: "string" }),
+    defineField({ name: "accountabilityText", title: "Accountability text", type: "text", rows: 4 }),
+    imageField("accountabilityImage", "Accountability image"),
+    defineField({ name: "accountabilityLink", title: "Accountability button", type: "siteLink" }),
+    defineField({ name: "storiesTitle", title: "Stories heading", type: "string" }),
+    defineField({ name: "storiesLink", title: "Stories link", type: "siteLink" }),
+  ],
+  preview: { prepare: () => ({ title: "Home page" }) },
+});

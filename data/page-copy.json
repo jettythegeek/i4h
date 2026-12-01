@@ -1,0 +1,1698 @@
+{
+  "about": [
+    {
+      "key": "mission-vision-values",
+      "label": "Mission, Vision & Values",
+      "value": "Mission, Vision & Values"
+    },
+    {
+      "key": "goals",
+      "label": "Goals",
+      "value": "Goals"
+    },
+    {
+      "key": "to-empower-vulnerable-women-single-mothers-and",
+      "label": "To empower vulnerable women, single mothers, and youth in Uganda through vocatio",
+      "value": "To empower vulnerable women, single mothers, and youth in Uganda through vocational skills training, education, nutrition, childcare, and psychosocial support, enabling families to achieve self-reliance and long-term stability."
+    },
+    {
+      "key": "our-mission",
+      "label": "Our Mission",
+      "value": "Our Mission"
+    },
+    {
+      "key": "communities-where-women-and-youth-are-economically",
+      "label": "Communities where women and youth are economically independent, children are saf",
+      "value": "Communities where women and youth are economically independent, children are safe and educated, and families thrive with dignity and hope."
+    },
+    {
+      "key": "our-vision",
+      "label": "Our Vision",
+      "value": "Our Vision"
+    },
+    {
+      "key": "our-values",
+      "label": "Our Values",
+      "value": "Our Values"
+    },
+    {
+      "key": "history",
+      "label": "History",
+      "value": "History"
+    },
+    {
+      "key": "christ-s-hands-centre-chc-was-initiated",
+      "label": "Christ’s Hands Centre (CHC) was initiated in 2024 in response to the visible suf",
+      "value": "Christ’s Hands Centre (CHC) was initiated in 2024 in response to the visible suffering of vulnerable women and children in Kasangati and surrounding communities. What began as a local effort to help families survive has grown into a structured centre offering vocational training, childcare, education, meals, and emotional support."
+    },
+    {
+      "key": "chc-was-created-in-recognition-of-the",
+      "label": "CHC was created in recognition of the fact that women cannot lift themselves out",
+      "value": "CHC was created in recognition of the fact that women cannot lift themselves out of poverty without practical skills, and that children cannot thrive without safety, nourishment, and care. By removing barriers such as hunger and lack of childcare, CHC enables mothers and youth to learn, heal, and build pathways to sustainable livelihoods."
+    },
+    {
+      "key": "today-chc-supports-some-of-the-most",
+      "label": "Today, CHC supports some of the most vulnerable families in Kasangati, while con",
+      "value": "Today, CHC supports some of the most vulnerable families in Kasangati, while continuing to seek the resources needed to expand and strengthen its programs"
+    },
+    {
+      "key": "theory-of-change",
+      "label": "Theory of Change",
+      "value": "Theory of Change"
+    },
+    {
+      "key": "if-chc-provides-vulnerable-single-mothers-and",
+      "label": "If CHC provides vulnerable single mothers and youth with daily nutrition, childc",
+      "value": "If CHC provides vulnerable single mothers and youth with daily nutrition, childcare, primary education, sexual education, psychosocial support, and comprehensive vocational skills training aligned with market needs…"
+    },
+    {
+      "key": "and-equips-graduates-with-entrepreneurship-training-financial",
+      "label": "AND equips graduates with entrepreneurship training, financial literacy to launc",
+      "value": "AND equips graduates with entrepreneurship training, financial literacy to launch microbusinesses…"
+    },
+    {
+      "key": "then-women-will-gain-employable-skills-start",
+      "label": "THEN women will gain employable skills, start small enterprises, earn income, an",
+      "value": "THEN women will gain employable skills, start small enterprises, earn income, and care for their children, while children receive consistent nutrition and education in a safe environment…"
+    },
+    {
+      "key": "so-that-families-break-cycles-of-poverty",
+      "label": "SO THAT families break cycles of poverty, reduce crisis-driven harm, and build s",
+      "value": "SO THAT families break cycles of poverty, reduce crisis-driven harm, and build stable, resilient, and empowered futures across generations."
+    },
+    {
+      "key": "our-team",
+      "label": "Our Team",
+      "value": "Our Team"
+    },
+    {
+      "key": "team-our-precious-assets",
+      "label": "Team, Our Precious Assets",
+      "value": "Team, Our Precious Assets"
+    },
+    {
+      "key": "ntono-moreen",
+      "label": "Ntono Moreen",
+      "value": "Ntono Moreen"
+    },
+    {
+      "key": "founder",
+      "label": "Founder",
+      "value": "Founder"
+    },
+    {
+      "key": "moreen-was-born-in-buyala-budondo-jinja",
+      "label": "Moreen was born in Buyala Budondo, Jinja District, Uganda, 1990. She graduated T",
+      "value": "Moreen was born in Buyala Budondo, Jinja District, Uganda, 1990. She graduated Trinity College Buwagi high school, 2009, and Busoga University (Iganga) Bachelor Arts (info management), 2012. Moreen resides in Kasangati, Wakiso District, Uganda."
+    },
+    {
+      "key": "tabula-robert",
+      "label": "Tabula Robert",
+      "value": "Tabula Robert"
+    },
+    {
+      "key": "vice-chairperson",
+      "label": "Vice Chairperson",
+      "value": "Vice Chairperson"
+    },
+    {
+      "key": "robert-was-born-in-nawangisa-iganga-district",
+      "label": "Robert was born in Nawangisa, Iganga District, Uganda, 1989. He graduated Jinja ",
+      "value": "Robert was born in Nawangisa, Iganga District, Uganda, 1989. He graduated Jinja Senior Secondary high school, 2006, Makerere University (Jinja) Bachelor of Science (Education), 2009, and Busoga University (Iganga) Bachelor of Science (Computer Technology), 2013. Robert resides in Kasangati, Wakiso District, Uganda."
+    },
+    {
+      "key": "robert-porter",
+      "label": "Robert Porter",
+      "value": "Robert Porter"
+    },
+    {
+      "key": "executive",
+      "label": "Executive",
+      "value": "Executive"
+    },
+    {
+      "key": "robert-was-born-in-weyburn-saskatchewan-canada",
+      "label": "Robert was born in Weyburn, Saskatchewan, Canada, 1953. He graduated Weyburn Col",
+      "value": "Robert was born in Weyburn, Saskatchewan, Canada, 1953. He graduated Weyburn Collegiate high school, 1971, Saint Olaf College Bachelor of Arts (Physics), 1974, and University of Texas (Austin) Masters of Science (Acoustics), 1981. Robert resides in Sidney, British Columbia, Canada."
+    },
+    {
+      "key": "06",
+      "label": "06",
+      "value": "06"
+    },
+    {
+      "key": "goals-2",
+      "label": "Goals",
+      "value": "Goals"
+    },
+    {
+      "key": "the-challenge",
+      "label": "The challenge",
+      "value": "The challenge"
+    },
+    {
+      "key": "the-poverty-skills-and-care-crisis-facing",
+      "label": "The Poverty, Skills, and Care Crisis Facing Vulnerable Families in Uganda",
+      "value": "The Poverty, Skills, and Care Crisis Facing Vulnerable Families in Uganda"
+    },
+    {
+      "key": "in-kasangati-and-surrounding-communities-in-uganda",
+      "label": "In Kasangati and surrounding communities in Uganda, vulnerable women, single mot",
+      "value": "In Kasangati and surrounding communities in Uganda, vulnerable women, single mothers, and youth face overlapping crises of extreme poverty, food insecurity, unemployment, and lack of childcare and education. Many families survive on one small meal per day. Mothers are often forced to choose between caring for their children and seeking skills or income. Youth lack access to market relevant training that could lead to employment or self-reliance."
+    },
+    {
+      "key": "these-pressures-are-not-only-economic-they",
+      "label": "These pressures are not only economic - they are deeply human. Chronic hunger, s",
+      "value": "These pressures are not only economic - they are deeply human. Chronic hunger, social isolation, and hopelessness have led to severe psychosocial distress among young mothers, with tragic consequences including suicide in some cases. Without integrated support systems, families remain trapped in cycles of poverty and crisis."
+    },
+    {
+      "key": "christ-s-hands-centre-exists-to-restore",
+      "label": "Christ’s Hands Centre exists to restore dignity, stability, and opportunity by a",
+      "value": "Christ’s Hands Centre exists to restore dignity, stability, and opportunity by addressing these challenges together - skills, food, care, and emotional support - not in isolation"
+    },
+    {
+      "key": "support-our-mission",
+      "label": "SUPPORT OUR MISSION",
+      "value": "SUPPORT OUR MISSION"
+    },
+    {
+      "key": "poverty",
+      "label": "Poverty",
+      "value": "Poverty"
+    },
+    {
+      "key": "skills",
+      "label": "Skills",
+      "value": "Skills"
+    },
+    {
+      "key": "childcare",
+      "label": "Childcare",
+      "value": "Childcare"
+    },
+    {
+      "key": "food",
+      "label": "Food",
+      "value": "Food"
+    }
+  ],
+  "what-we-do": [
+    {
+      "key": "where-we-work",
+      "label": "Where we work",
+      "value": "Where we work"
+    },
+    {
+      "key": "christ-s-hands-centre-works-in-kasangati",
+      "label": "Christ’s Hands Centre works in Kasangati and surrounding communities in Uganda, ",
+      "value": "Christ’s Hands Centre works in Kasangati and surrounding communities in Uganda, serving families facing the highest levels of vulnerability and limited access to social services - regardless of religion, ethnicity, gender, or sexual orientation."
+    },
+    {
+      "key": "who-we-serve",
+      "label": "Who we serve",
+      "value": "Who we serve"
+    },
+    {
+      "key": "chc-equips-vulnerable-women-with-market-relevant",
+      "label": "CHC equips vulnerable women with market-relevant vocational skills, daily meals,",
+      "value": "CHC equips vulnerable women with market-relevant vocational skills, daily meals, and counselling, helping them build income, confidence, and independence beyond daily survival."
+    },
+    {
+      "key": "vulnerable-women",
+      "label": "Vulnerable women",
+      "value": "Vulnerable women"
+    },
+    {
+      "key": "on-site-childcare-daily-meals-and-counselling",
+      "label": "On-site childcare, daily meals, and counselling let single mothers train without",
+      "value": "On-site childcare, daily meals, and counselling let single mothers train without choosing between learning and caring, building skills and stable income for their families."
+    },
+    {
+      "key": "single-mothers",
+      "label": "Single mothers",
+      "value": "Single mothers"
+    },
+    {
+      "key": "out-of-school-youth-gain-free-hands",
+      "label": "Out-of-school youth gain free, hands-on training in ICT, tailoring, baking, weld",
+      "value": "Out-of-school youth gain free, hands-on training in ICT, tailoring, baking, welding, hair and barbering, bar and liquid soap making, and notebook making, plus entrepreneurship skills to turn learning into employment or small businesses."
+    },
+    {
+      "key": "out-of-school-youth",
+      "label": "Out-of-school youth",
+      "value": "Out-of-school youth"
+    },
+    {
+      "key": "chc-set-up-the-dedicated-ocean-of",
+      "label": "CHC set up the dedicated Ocean of Knowledge Registered Primary School, where chi",
+      "value": "CHC set up the dedicated Ocean of Knowledge Registered Primary School, where children receive safe childcare, early education, and daily meals, helping them stay nourished and ready to learn, while their parents receive skills training."
+    },
+    {
+      "key": "children",
+      "label": "Children",
+      "value": "Children"
+    },
+    {
+      "key": "support-our-work",
+      "label": "SUPPORT OUR WORK",
+      "value": "SUPPORT OUR WORK"
+    },
+    {
+      "key": "what-we-prioritize",
+      "label": "What we prioritize",
+      "value": "What we prioritize"
+    },
+    {
+      "key": "our-priorities-reflect-a-holistic-approach-that",
+      "label": "Our priorities reflect a holistic approach that addresses immediate survival nee",
+      "value": "Our priorities reflect a holistic approach that addresses immediate survival needs while building long-term pathways to dignity, income, and family resilience."
+    },
+    {
+      "key": "whole-family-empowerment",
+      "label": "Whole Family Empowerment",
+      "value": "Whole Family Empowerment"
+    },
+    {
+      "key": "christ-s-hands-centre-prioritizes-whole-family",
+      "label": "Christ’s Hands Centre prioritizes whole-family empowerment. By addressing the in",
+      "value": "Christ’s Hands Centre prioritizes whole-family empowerment. By addressing the interconnected realities of hunger, childcare, skills, and emotional wellbeing, we create pathways for vulnerable women and children to move beyond crisis and toward stable, self-reliant lives."
+    },
+    {
+      "key": "this-integrated-approach-strengthens-families-today-while",
+      "label": "This integrated approach strengthens families today while building healthier, mo",
+      "value": "This integrated approach strengthens families today while building healthier, more resilient communities for generations to come."
+    },
+    {
+      "key": "market-relevant-vocational-skills",
+      "label": "Market-Relevant Vocational Skills",
+      "value": "Market-Relevant Vocational Skills"
+    },
+    {
+      "key": "chc-prioritizes-vocational-skills-that-translate-directly",
+      "label": "CHC prioritizes vocational skills that translate directly into real income oppor",
+      "value": "CHC prioritizes vocational skills that translate directly into real income opportunities. Training is designed around trades with proven demand in local markets, enabling participants to secure employment or launch micro-enterprises."
+    },
+    {
+      "key": "programs-include-tailoring-and-fashion-design-baking",
+      "label": "Programs include tailoring and fashion design, baking and confectionery, bar and",
+      "value": "Programs include tailoring and fashion design, baking and confectionery, bar and liquid soap making, metal fabrication, notebook production, hair and barbering, and information technology. These skills are paired with entrepreneurship, budgeting, and financial literacy so graduates can move from training to sustainable livelihoods."
+    },
+    {
+      "key": "our-focus-is-not-certification-alone-but",
+      "label": "Our focus is not certification alone, but practical employability - skills that ",
+      "value": "Our focus is not certification alone, but practical employability - skills that can be used immediately, even in modest or informal settings."
+    },
+    {
+      "key": "long-term-family-stability-over-short-term",
+      "label": "Long-Term Family Stability Over Short-Term Relief",
+      "value": "Long-Term Family Stability Over Short-Term Relief"
+    },
+    {
+      "key": "while-emergency-needs-are-real-chc-prioritizes",
+      "label": "While emergency needs are real, CHC prioritizes long-term family stability over ",
+      "value": "While emergency needs are real, CHC prioritizes long-term family stability over temporary relief. Every program is designed to move families from survival to self-reliance."
+    },
+    {
+      "key": "our-goal-is-not-short-term-assistance",
+      "label": "Our goal is not short-term assistance, but durable change - families who are res",
+      "value": "Our goal is not short-term assistance, but durable change - families who are resilient, empowered, and able to shape their own futures."
+    },
+    {
+      "key": "most-tvet-programs-focus-narrowly-on-skills",
+      "label": "Most TVET programs focus narrowly on skills delivery and assume learners can tra",
+      "value": "Most TVET programs focus narrowly on skills delivery and assume learners can translate training into income independently. CHC improves on this approach by designing TVET as a full participation-to-outcomes system that removes structural barriers to attendance, completion, and post-training success."
+    },
+    {
+      "key": "support-our-mission",
+      "label": "SUPPORT OUR MISSION",
+      "value": "SUPPORT OUR MISSION"
+    }
+  ],
+  "programs": [
+    {
+      "key": "tvet-wrap",
+      "label": "TVET-WRAP",
+      "value": "TVET-WRAP"
+    },
+    {
+      "key": "tvet-wrap-whole-family-resilience-advancement-program",
+      "label": "TVET-WRAP (Whole-Family Resilience & Advancement Program) is a community-owned v",
+      "value": "TVET-WRAP (Whole-Family Resilience & Advancement Program) is a community-owned vocational training program in Kasangati and surrounding communities in central Uganda. It helps women, single mothers, and out-of-school youth overcome unemployment, poverty, and food insecurity, contributing to SDGs 1, 2, 3, 4, 5, 8, and 10."
+    },
+    {
+      "key": "rather-than-offering-stand-alone-training-it",
+      "label": "Rather than offering stand-alone training, it removes the barriers that keep vul",
+      "value": "Rather than offering stand-alone training, it removes the barriers that keep vulnerable people from completing a course. On-site childcare and early education, daily meals, psychosocial support, and sanitary supplies let participants, especially young single mothers, focus on learning while their children stay safe and nourished. By supporting caregivers and children together, it strengthens household stability and sustained learning."
+    },
+    {
+      "key": "training-is-matched-to-local-labour-demand",
+      "label": "Training is matched to local labour demand and prioritizes practical, immediatel",
+      "value": "Training is matched to local labour demand and prioritizes practical, immediately usable skills over certification alone. Learners choose from tailoring, baking, soap and detergent making, metal fabrication, notebook production, hair and barbering, and information technology. Entrepreneurship, financial literacy, and business mentoring open pathways to employment and micro-enterprise."
+    },
+    {
+      "key": "access-is-addressed-through-an-entirely-community",
+      "label": "Access is addressed through an entirely community-based delivery model, eliminat",
+      "value": "Access is addressed through an entirely community-based delivery model, eliminating transportation and cost barriers that disproportionately affect women and low-income participants. Training is offered in locally relevant trades that do not require prior formal education, enabling participation by learners with limited literacy or interrupted schooling. Currently, participation is free ensuring access for households experiencing extreme poverty. even as applicants go through a rigorous screening process to ensure only the most deserving attend."
+    },
+    {
+      "key": "learn-more-about-our-impact",
+      "label": "LEARN MORE ABOUT OUR IMPACT",
+      "value": "LEARN MORE ABOUT OUR IMPACT"
+    }
+  ],
+  "impact": [
+    {
+      "key": "impact-to-date",
+      "label": "Impact to date",
+      "value": "Impact to date"
+    },
+    {
+      "key": "measured-outcomes-show-how-integrated-skills-nutrition",
+      "label": "Measured outcomes show how integrated skills, nutrition, childcare, and family s",
+      "value": "Measured outcomes show how integrated skills, nutrition, childcare, and family support create lasting change."
+    },
+    {
+      "key": "canadian-registered-charity",
+      "label": "Canadian Registered Charity",
+      "value": "Canadian Registered Charity"
+    },
+    {
+      "key": "christ-s-hands-centre-society",
+      "label": "Christ’s Hands Centre Society",
+      "value": "Christ’s Hands Centre Society"
+    },
+    {
+      "key": "charity-registration-no-79734-2367-rr0001",
+      "label": "Charity registration No: 79734 2367 RR0001",
+      "value": "Charity registration No: 79734 2367 RR0001"
+    },
+    {
+      "key": "christ-s-hands-centre-is-accountable-to",
+      "label": "Christ’s Hands Centre is accountable to its Canadian and international donors. F",
+      "value": "Christ’s Hands Centre is accountable to its Canadian and international donors. For grant-level reporting or a due-diligence conversation, please contact our team directly."
+    },
+    {
+      "key": "students-currently-enrolled-240-adults-and-102",
+      "label": "students currently enrolled (240 adults and 102 children)",
+      "value": "students currently enrolled (240 adults and 102 children)"
+    },
+    {
+      "key": "342",
+      "label": "342",
+      "value": "342"
+    },
+    {
+      "key": "graduates-who-completed-training",
+      "label": "graduates who completed training",
+      "value": "graduates who completed training"
+    },
+    {
+      "key": "782",
+      "label": "782",
+      "value": "782"
+    },
+    {
+      "key": "of-expenditure-invested-directly-in-programs",
+      "label": "of expenditure invested directly in programs",
+      "value": "of expenditure invested directly in programs"
+    },
+    {
+      "key": "98",
+      "label": "98%",
+      "value": "98%"
+    },
+    {
+      "key": "of-programs-free-of-charge-and-volunteer",
+      "label": "of programs free of charge and volunteer-driven",
+      "value": "of programs free of charge and volunteer-driven"
+    },
+    {
+      "key": "100",
+      "label": "100%",
+      "value": "100%"
+    }
+  ],
+  "partner": [
+    {
+      "key": "partnerships-make-whole-family-empowerment-possible",
+      "label": "Partnerships make whole-family empowerment possible.",
+      "value": "Partnerships make whole-family empowerment possible."
+    },
+    {
+      "key": "public-and-private-partners-are-a-key",
+      "label": "Public and private partners are a key component of CHC’s success.",
+      "value": "Public and private partners are a key component of CHC’s success."
+    },
+    {
+      "key": "we-collaborate-with-corporations-foundations-government-agencies",
+      "label": "We collaborate with corporations, foundations, government agencies, development ",
+      "value": "We collaborate with corporations, foundations, government agencies, development partners, and other strategic partners to deliver integrated skills training and family support to vulnerable women, single mothers, youth, and children in Kasangati, Uganda. Partnerships may include funding, training materials and equipment, in-kind supplies, or professional expertise."
+    },
+    {
+      "key": "beyond-critical-financial-support-many-partners-contribute",
+      "label": "Beyond critical financial support, many partners contribute the materials, tools",
+      "value": "Beyond critical financial support, many partners contribute the materials, tools, and know-how that let us deliver free, high-quality vocational training and care to families who have nothing to pay."
+    },
+    {
+      "key": "we-re-always-happy-to-explore-new",
+      "label": "We’re always happy to explore new ways to collaborate. To discuss a partnership,",
+      "value": "We’re always happy to explore new ways to collaborate. To discuss a partnership, send us a partnership enquiry and the right person will follow up."
+    },
+    {
+      "key": "you-can-also-consider-a-donation-in",
+      "label": "You can also consider a donation in support of our mission.",
+      "value": "You can also consider a donation in support of our mission."
+    },
+    {
+      "key": "donate",
+      "label": "DONATE",
+      "value": "DONATE"
+    },
+    {
+      "key": "by-the-numbers",
+      "label": "By the numbers",
+      "value": "By the numbers"
+    },
+    {
+      "key": "ways-to-contribute",
+      "label": "Ways to contribute",
+      "value": "Ways to contribute"
+    },
+    {
+      "key": "the-strongest-partnerships-match-a-real-operating",
+      "label": "The strongest partnerships match a real operating need with something a partner ",
+      "value": "The strongest partnerships match a real operating need with something a partner can provide well."
+    },
+    {
+      "key": "sponsor-a-mother-a-full-program-stream",
+      "label": "Sponsor a mother, a full program stream, or the meals, childcare, and counsellin",
+      "value": "Sponsor a mother, a full program stream, or the meals, childcare, and counselling that support them."
+    },
+    {
+      "key": "funding",
+      "label": "Funding",
+      "value": "Funding"
+    },
+    {
+      "key": "provide-sewing-machines-computers-baking-supplies-metal",
+      "label": "Provide sewing machines, computers, baking supplies, metal fabrication tools, or",
+      "value": "Provide sewing machines, computers, baking supplies, metal fabrication tools, or other equipment suited to our trades."
+    },
+    {
+      "key": "training-materials-and-equipment",
+      "label": "Training materials and equipment",
+      "value": "Training materials and equipment"
+    },
+    {
+      "key": "contribute-food-school-supplies-fabrics-or-the",
+      "label": "Contribute food, school supplies, fabrics, or the materials used to produce reus",
+      "value": "Contribute food, school supplies, fabrics, or the materials used to produce reusable sanitary pads."
+    },
+    {
+      "key": "in-kind-supplies",
+      "label": "In-kind supplies",
+      "value": "In-kind supplies"
+    },
+    {
+      "key": "offer-skills-that-help-our-team-train",
+      "label": "Offer skills that help our team train, mentor, and measure results, from busines",
+      "value": "Offer skills that help our team train, mentor, and measure results, from business and financial literacy coaching to counselling and program evaluation."
+    },
+    {
+      "key": "professional-expertise",
+      "label": "Professional expertise",
+      "value": "Professional expertise"
+    },
+    {
+      "key": "students-currently-enrolled-240-adults-and-102",
+      "label": "students currently enrolled (240 adults and 102 children)",
+      "value": "students currently enrolled (240 adults and 102 children)"
+    },
+    {
+      "key": "342",
+      "label": "342",
+      "value": "342"
+    },
+    {
+      "key": "graduates-who-completed-training",
+      "label": "graduates who completed training",
+      "value": "graduates who completed training"
+    },
+    {
+      "key": "782",
+      "label": "782",
+      "value": "782"
+    },
+    {
+      "key": "of-expenditure-invested-directly-in-programs",
+      "label": "of expenditure invested directly in programs",
+      "value": "of expenditure invested directly in programs"
+    },
+    {
+      "key": "98",
+      "label": "98%",
+      "value": "98%"
+    },
+    {
+      "key": "of-programs-free-of-charge-and-volunteer",
+      "label": "of programs free of charge and volunteer-driven",
+      "value": "of programs free of charge and volunteer-driven"
+    },
+    {
+      "key": "100",
+      "label": "100%",
+      "value": "100%"
+    },
+    {
+      "key": "why-partner-with-christ-s-hands-centre",
+      "label": "Why partner with Christ’s Hands Centre?",
+      "value": "Why partner with Christ’s Hands Centre?"
+    },
+    {
+      "key": "our-partners-help-bring-skills-nutrition-and",
+      "label": "Our partners help bring skills, nutrition, and care to some of Uganda’s most vul",
+      "value": "Our partners help bring skills, nutrition, and care to some of Uganda’s most vulnerable families, delivering lasting change one learner and one family at a time."
+    },
+    {
+      "key": "build-a-partnership-or-fund-a-program",
+      "label": "Build a partnership, or fund a program today.",
+      "value": "Build a partnership, or fund a program today."
+    },
+    {
+      "key": "partner-with-us",
+      "label": "PARTNER WITH US",
+      "value": "PARTNER WITH US"
+    },
+    {
+      "key": "donate-2",
+      "label": "DONATE",
+      "value": "DONATE"
+    }
+  ],
+  "donate": [
+    {
+      "key": "monthly-giving",
+      "label": "Monthly Giving",
+      "value": "Monthly Giving"
+    },
+    {
+      "key": "sponsor-a-mother",
+      "label": "Sponsor a mother",
+      "value": "Sponsor a mother"
+    },
+    {
+      "key": "ca-25-month-helps-one-mother-to",
+      "label": "CA$25/month helps one mother to complete a vocational training program.",
+      "value": "CA$25/month helps one mother to complete a vocational training program."
+    },
+    {
+      "key": "many-families-in-kasangati-survive-on-one",
+      "label": "Many families in Kasangati survive on one small meal per day. Mothers must choos",
+      "value": "Many families in Kasangati survive on one small meal per day. Mothers must choose between caring for their children and learning a trade. Youth have no access to training that leads to work."
+    },
+    {
+      "key": "chc-s-tvet-wrap-program-closes-that",
+      "label": "CHC’s TVET-WRAP program closes that gap by combining vocational training with da",
+      "value": "CHC’s TVET-WRAP program closes that gap by combining vocational training with daily meals, childcare, counselling, and sanitary supplies. Training and school are completely free, and all instruction is delivered by volunteers."
+    },
+    {
+      "key": "in-2025-funding-gaps-forced-us-to",
+      "label": "In 2025, funding gaps forced us to pause most programs. Your gift can help us su",
+      "value": "In 2025, funding gaps forced us to pause most programs. Your gift can help us support vulnerable women including single mothers in rural Uganda."
+    },
+    {
+      "key": "families-cannot-thrive-unless-both-caregivers-and",
+      "label": "“Families cannot thrive unless both caregivers and children are supported togeth",
+      "value": "“Families cannot thrive unless both caregivers and children are supported together.”"
+    },
+    {
+      "key": "monthly-gifts-and-what-they-support",
+      "label": "Monthly gifts and what they support",
+      "value": "Monthly gifts and what they support"
+    },
+    {
+      "key": "choose-a-monthly-amount-and-help-mothers",
+      "label": "Choose a monthly amount and help mothers complete vocational training programs.",
+      "value": "Choose a monthly amount and help mothers complete vocational training programs."
+    },
+    {
+      "key": "give-monthly",
+      "label": "GIVE MONTHLY",
+      "value": "GIVE MONTHLY"
+    },
+    {
+      "key": "ca-300",
+      "label": "CA$300",
+      "value": "CA$300"
+    },
+    {
+      "key": "enables-one-mother-to-complete-a-vocational",
+      "label": "Enables one mother to complete a vocational training program",
+      "value": "Enables one mother to complete a vocational training program"
+    },
+    {
+      "key": "your-gift-covers-one-woman-s-path",
+      "label": "Your gift covers one woman’s path from training to income, with the materials, m",
+      "value": "Your gift covers one woman’s path from training to income, with the materials, meals, childcare for her children, and support she needs to graduate."
+    },
+    {
+      "key": "that-works-out-to-ca-25-a",
+      "label": "That works out to CA$25 a month for a year. Participants pay nothing, and all in",
+      "value": "That works out to CA$25 a month for a year. Participants pay nothing, and all instruction and administration are delivered by volunteers, so your gift goes to the learner."
+    },
+    {
+      "key": "women-cannot-lift-themselves-out-of-poverty",
+      "label": "“Women cannot lift themselves out of poverty without practical skills, and child",
+      "value": "“Women cannot lift themselves out of poverty without practical skills, and children cannot thrive without safety, nourishment, and care. Help us reach the next mother.”"
+    },
+    {
+      "key": "giving-ladder",
+      "label": "Giving Ladder",
+      "value": "Giving Ladder"
+    },
+    {
+      "key": "every-tier-enables-mothers-to-complete-vocational",
+      "label": "Every tier enables mothers to complete vocational training programs.",
+      "value": "Every tier enables mothers to complete vocational training programs."
+    },
+    {
+      "key": "donate-now",
+      "label": "DONATE NOW",
+      "value": "DONATE NOW"
+    },
+    {
+      "key": "ca-25-month",
+      "label": "CA$25/month",
+      "value": "CA$25/month"
+    },
+    {
+      "key": "ca-300-annually",
+      "label": "CA$300 annually",
+      "value": "CA$300 annually"
+    },
+    {
+      "key": "enables-one-mother-to-complete-a-vocational-2",
+      "label": "Enables one mother to complete a vocational training program.",
+      "value": "Enables one mother to complete a vocational training program."
+    },
+    {
+      "key": "ca-50-month",
+      "label": "CA$50/month",
+      "value": "CA$50/month"
+    },
+    {
+      "key": "ca-600-annually",
+      "label": "CA$600 annually",
+      "value": "CA$600 annually"
+    },
+    {
+      "key": "enables-two-mothers-to-complete-vocational-training",
+      "label": "Enables two mothers to complete vocational training programs.",
+      "value": "Enables two mothers to complete vocational training programs."
+    },
+    {
+      "key": "ca-100-month",
+      "label": "CA$100/month",
+      "value": "CA$100/month"
+    },
+    {
+      "key": "ca-1-200-annually",
+      "label": "CA$1,200 annually",
+      "value": "CA$1,200 annually"
+    },
+    {
+      "key": "enables-four-mothers-to-complete-vocational-training",
+      "label": "Enables four mothers to complete vocational training programs.",
+      "value": "Enables four mothers to complete vocational training programs."
+    },
+    {
+      "key": "ca-250-month",
+      "label": "CA$250/month",
+      "value": "CA$250/month"
+    },
+    {
+      "key": "ca-3-000-annually",
+      "label": "CA$3,000 annually",
+      "value": "CA$3,000 annually"
+    },
+    {
+      "key": "enables-ten-mothers-to-complete-vocational-training",
+      "label": "Enables ten mothers to complete vocational training programs.",
+      "value": "Enables ten mothers to complete vocational training programs."
+    },
+    {
+      "key": "ways-to-give",
+      "label": "Ways to give",
+      "value": "Ways to give"
+    },
+    {
+      "key": "recommend-a-grant-from-your-daf-to",
+      "label": "Recommend a grant from your DAF to support Christ’s Hands Centre’s mission. Char",
+      "value": "Recommend a grant from your DAF to support Christ’s Hands Centre’s mission. Charity registration No: 79734 2367 RR0001."
+    },
+    {
+      "key": "donor-advised-fund",
+      "label": "Donor Advised Fund",
+      "value": "Donor Advised Fund"
+    },
+    {
+      "key": "leave-a-gift-in-your-will-to",
+      "label": "Leave a gift in your will to support Christ’s Hands Centre — beyond your lifetim",
+      "value": "Leave a gift in your will to support Christ’s Hands Centre — beyond your lifetime."
+    },
+    {
+      "key": "legacy-giving",
+      "label": "Legacy Giving",
+      "value": "Legacy Giving"
+    },
+    {
+      "key": "canadian-registered-charity",
+      "label": "Canadian Registered Charity",
+      "value": "Canadian Registered Charity"
+    },
+    {
+      "key": "donation-make-a-difference",
+      "label": "Make a Difference",
+      "value": "Make a Difference"
+    },
+    {
+      "key": "donation-every-donation-matters",
+      "label": "Every Donation Matters",
+      "value": "Every Donation Matters"
+    },
+    {
+      "key": "donation-contributions-from-canada-or-usa-donors-are-eligible",
+      "label": "Contributions from Canada or USA donors are eligible for CRA or IRS charitable c",
+      "value": "Contributions from Canada or USA donors are eligible for CRA or IRS charitable contribution receipts respectively. Cumulative donations of $20.00 (CAD or USD) or more per year will receive a charitable donation receipt in February of the next year."
+    },
+    {
+      "key": "donation-click-below-to-donate",
+      "label": "Click Below to Donate",
+      "value": "Click Below to Donate"
+    },
+    {
+      "key": "donation-hide-giving-options",
+      "label": "Hide giving options",
+      "value": "Hide giving options"
+    },
+    {
+      "key": "donation-show-giving-options",
+      "label": "Show giving options",
+      "value": "Show giving options"
+    },
+    {
+      "key": "donation-information-communications-technology-ict",
+      "label": "Information/Communications Technology (ICT)",
+      "value": "Information/Communications Technology (ICT)"
+    },
+    {
+      "key": "donation-400-ca-month-4-800-ca-year",
+      "label": "$400 CA/month ($4,800 CA/year)",
+      "value": "$400 CA/month ($4,800 CA/year)"
+    },
+    {
+      "key": "donation-provides-boda-boda-transport-for-volunteer-teachers",
+      "label": "Provides boda-boda transport for volunteer teachers",
+      "value": "Provides boda-boda transport for volunteer teachers"
+    },
+    {
+      "key": "donation-barbering-beauty-salon",
+      "label": "Barbering/Beauty Salon",
+      "value": "Barbering/Beauty Salon"
+    },
+    {
+      "key": "donation-1-600-ca-month-19-200-ca-year",
+      "label": "$1,600 CA/month ($19,200 CA/year)",
+      "value": "$1,600 CA/month ($19,200 CA/year)"
+    },
+    {
+      "key": "donation-provides-shampoo-shaving-supplies",
+      "label": "Provides shampoo/shaving supplies",
+      "value": "Provides shampoo/shaving supplies"
+    },
+    {
+      "key": "donation-tailoring-fashion-design",
+      "label": "Tailoring/Fashion Design",
+      "value": "Tailoring/Fashion Design"
+    },
+    {
+      "key": "donation-2-000-ca-month-24-000-ca-year",
+      "label": "$2,000 CA/month ($24,000 CA/year)",
+      "value": "$2,000 CA/month ($24,000 CA/year)"
+    },
+    {
+      "key": "donation-provides-fabric-thread-lace-zippers-needles-etc",
+      "label": "Provides fabric/thread/lace/zippers/needles/etc.",
+      "value": "Provides fabric/thread/lace/zippers/needles/etc."
+    },
+    {
+      "key": "donation-reusable-menstrual-pads",
+      "label": "Reusable Menstrual Pads",
+      "value": "Reusable Menstrual Pads"
+    },
+    {
+      "key": "donation-2-600-ca-month-31-200-ca-year",
+      "label": "$2,600 CA/month ($31,200 CA/year)",
+      "value": "$2,600 CA/month ($31,200 CA/year)"
+    },
+    {
+      "key": "donation-provides-special-fabric-includes-basic-sex-education-outreach",
+      "label": "Provides special fabric (includes Basic Sex Education Outreach expenses)",
+      "value": "Provides special fabric (includes Basic Sex Education Outreach expenses)"
+    },
+    {
+      "key": "donation-liquid-soap-making",
+      "label": "Liquid-Soap Making",
+      "value": "Liquid-Soap Making"
+    },
+    {
+      "key": "donation-3-500-ca-month-42-000-ca-year",
+      "label": "$3,500 CA/month ($42,000 CA/year)",
+      "value": "$3,500 CA/month ($42,000 CA/year)"
+    },
+    {
+      "key": "donation-provides-input-chemicals",
+      "label": "Provides input chemicals",
+      "value": "Provides input chemicals"
+    },
+    {
+      "key": "donation-notebook-making",
+      "label": "Notebook Making",
+      "value": "Notebook Making"
+    },
+    {
+      "key": "donation-4-000-ca-month-48-000-ca-year",
+      "label": "$4,000 CA/month ($48,000 CA/year)",
+      "value": "$4,000 CA/month ($48,000 CA/year)"
+    },
+    {
+      "key": "donation-provides-recycled-paper-covers-embossing-foil-binding-needles",
+      "label": "Provides recycled paper/covers/embossing-foil/binding needles, etc.",
+      "value": "Provides recycled paper/covers/embossing-foil/binding needles, etc."
+    },
+    {
+      "key": "donation-metal-fabrication",
+      "label": "Metal Fabrication",
+      "value": "Metal Fabrication"
+    },
+    {
+      "key": "donation-provides-metal-and-welding-supplies",
+      "label": "Provides metal and welding supplies",
+      "value": "Provides metal and welding supplies"
+    },
+    {
+      "key": "donation-bar-soap-making",
+      "label": "Bar-Soap Making",
+      "value": "Bar-Soap Making"
+    },
+    {
+      "key": "donation-4-500-ca-month-54-000-ca-year",
+      "label": "$4,500 CA/month ($54,000 CA/year)",
+      "value": "$4,500 CA/month ($54,000 CA/year)"
+    },
+    {
+      "key": "donation-bakery-confectionary",
+      "label": "Bakery/Confectionary",
+      "value": "Bakery/Confectionary"
+    },
+    {
+      "key": "donation-4-600-ca-month-55-200-ca-year",
+      "label": "$4,600 CA/month ($55,200 CA/year)",
+      "value": "$4,600 CA/month ($55,200 CA/year)"
+    },
+    {
+      "key": "donation-provides-flour-sugar-eggs-milk-butter-sifters-etc",
+      "label": "Provides flour/sugar/eggs/milk/butter/sifters/etc.",
+      "value": "Provides flour/sugar/eggs/milk/butter/sifters/etc."
+    },
+    {
+      "key": "donation-300-us-month-3-600-us-year",
+      "label": "$300 US/month ($3,600 US/year)",
+      "value": "$300 US/month ($3,600 US/year)"
+    },
+    {
+      "key": "donation-1-150-us-month-13-800-us-year",
+      "label": "$1,150 US/month ($13,800 US/year)",
+      "value": "$1,150 US/month ($13,800 US/year)"
+    },
+    {
+      "key": "donation-1-400-us-month-16-800-us-year",
+      "label": "$1,400 US/month ($16,800 US/year)",
+      "value": "$1,400 US/month ($16,800 US/year)"
+    },
+    {
+      "key": "donation-1-900-us-month-22-800-us-year",
+      "label": "$1,900 US/month ($22,800 US/year)",
+      "value": "$1,900 US/month ($22,800 US/year)"
+    },
+    {
+      "key": "donation-2-400-us-month-28-800-us-year",
+      "label": "$2,400 US/month ($28,800 US/year)",
+      "value": "$2,400 US/month ($28,800 US/year)"
+    },
+    {
+      "key": "donation-2-900-us-month-34-800-us-year",
+      "label": "$2,900 US/month ($34,800 US/year)",
+      "value": "$2,900 US/month ($34,800 US/year)"
+    },
+    {
+      "key": "donation-3-200-us-month-38-400-us-year",
+      "label": "$3,200 US/month ($38,400 US/year)",
+      "value": "$3,200 US/month ($38,400 US/year)"
+    },
+    {
+      "key": "donation-3-300-us-month-39-600-us-year",
+      "label": "$3,300 US/month ($39,600 US/year)",
+      "value": "$3,300 US/month ($39,600 US/year)"
+    },
+    {
+      "key": "donation-canada",
+      "label": "Canada",
+      "value": "Canada"
+    },
+    {
+      "key": "donation-click-here-for-canada-based-donations",
+      "label": "Click here for Canada-based donations",
+      "value": "Click here for Canada-based donations"
+    },
+    {
+      "key": "donation-canada-based-donations",
+      "label": "Canada-Based Donations",
+      "value": "Canada-Based Donations"
+    },
+    {
+      "key": "donation-christ-s-hands-centre-is-a-non-profit",
+      "label": "Christ’s Hands Centre is a Non-Profit Society incorporated in British Columbia",
+      "value": "Christ’s Hands Centre is a Non-Profit Society incorporated in British Columbia"
+    },
+    {
+      "key": "donation-cra-registered-charity",
+      "label": "CRA Registered Charity",
+      "value": "CRA Registered Charity"
+    },
+    {
+      "key": "donation-registration-79734-2367-rr0001",
+      "label": "Registration #79734 2367 RR0001",
+      "value": "Registration #79734 2367 RR0001"
+    },
+    {
+      "key": "donation-donate-via-paypal",
+      "label": "Donate via PayPal",
+      "value": "Donate via PayPal"
+    },
+    {
+      "key": "donation-1-9-fee-deducted",
+      "label": "1.9% fee deducted",
+      "value": "1.9% fee deducted"
+    },
+    {
+      "key": "donation-secure-credit-card-processing-through-paypal",
+      "label": "Secure credit card processing through PayPal.",
+      "value": "Secure credit card processing through PayPal."
+    },
+    {
+      "key": "donation-donate-via-canadahelps",
+      "label": "Donate via CanadaHelps",
+      "value": "Donate via CanadaHelps"
+    },
+    {
+      "key": "donation-4-0-fee-deducted",
+      "label": "4.0% fee deducted",
+      "value": "4.0% fee deducted"
+    },
+    {
+      "key": "donation-canadahelps-is-a-separate-cra-registered-canadian-charity",
+      "label": "CanadaHelps is a separate CRA-registered Canadian Charity. Donations to CanadaHe",
+      "value": "CanadaHelps is a separate CRA-registered Canadian Charity. Donations to CanadaHelps automatically receive CRA charitable-contribution tax receipts from CanadaHelps, not CHC."
+    },
+    {
+      "key": "donation-donate-with-canadahelps",
+      "label": "DONATE WITH CANADAHELPS",
+      "value": "DONATE WITH CANADAHELPS"
+    },
+    {
+      "key": "donation-donate-by-interac-e-transfer",
+      "label": "Donate by Interac E-Transfer",
+      "value": "Donate by Interac E-Transfer"
+    },
+    {
+      "key": "donation-0-fee",
+      "label": "0% fee",
+      "value": "0% fee"
+    },
+    {
+      "key": "donation-donate-by-cheque",
+      "label": "Donate by Cheque",
+      "value": "Donate by Cheque"
+    },
+    {
+      "key": "donation-donate-appreciated-securities",
+      "label": "Donate Appreciated Securities",
+      "value": "Donate Appreciated Securities"
+    },
+    {
+      "key": "donation-get-charitable-donation-credit-for-the-market-value",
+      "label": "Get charitable-donation credit for the market value of your stocks or bonds. Pay",
+      "value": "Get charitable-donation credit for the market value of your stocks or bonds. Pay no capital gains tax. CHC gets 100% of market value — no commission."
+    },
+    {
+      "key": "donation-contact-us-about-securities",
+      "label": "CONTACT US ABOUT SECURITIES",
+      "value": "CONTACT US ABOUT SECURITIES"
+    },
+    {
+      "key": "donation-donor-advised-funds",
+      "label": "Donor Advised Funds",
+      "value": "Donor Advised Funds"
+    },
+    {
+      "key": "donation-recommend-a-grant-from-your-daf-to-support",
+      "label": "Recommend a grant from your DAF to support Christ’s Hands Centre Society’s missi",
+      "value": "Recommend a grant from your DAF to support Christ’s Hands Centre Society’s mission."
+    },
+    {
+      "key": "donation-give-via-daf",
+      "label": "GIVE VIA DAF",
+      "value": "GIVE VIA DAF"
+    },
+    {
+      "key": "donation-legacy-giving",
+      "label": "Legacy Giving",
+      "value": "Legacy Giving"
+    },
+    {
+      "key": "donation-leave-a-gift-in-your-will-to-support",
+      "label": "Leave a gift in your will to support Christ’s Hands Centre — beyond your lifetim",
+      "value": "Leave a gift in your will to support Christ’s Hands Centre — beyond your lifetime."
+    },
+    {
+      "key": "donation-plan-your-legacy",
+      "label": "PLAN YOUR LEGACY",
+      "value": "PLAN YOUR LEGACY"
+    },
+    {
+      "key": "donation-donate-your-car",
+      "label": "Donate Your Car",
+      "value": "Donate Your Car"
+    },
+    {
+      "key": "donation-donate-a-vehicle",
+      "label": "DONATE A VEHICLE",
+      "value": "DONATE A VEHICLE"
+    },
+    {
+      "key": "donation-you-will-be-a-christ-s-hands-centre",
+      "label": "You will be a Christ’s Hands Centre Hero when you contribute monthly toward the ",
+      "value": "You will be a Christ’s Hands Centre Hero when you contribute monthly toward the expenses of offering training and nutrition programs at Christ’s Hands: Skills-Training & Child-Development Centre, Kasangati, Uganda."
+    },
+    {
+      "key": "donation-this-support-opportunity-is-available-for-withdrawals-from",
+      "label": "This support opportunity is available for withdrawals from Canadian financial in",
+      "value": "This support opportunity is available for withdrawals from Canadian financial institutions only."
+    },
+    {
+      "key": "donation-21-ca-per-month",
+      "label": "$21 CA per month",
+      "value": "$21 CA per month"
+    },
+    {
+      "key": "donation-250-ca-per-year",
+      "label": "$250 CA per year",
+      "value": "$250 CA per year"
+    },
+    {
+      "key": "donation-350-ca-per-month",
+      "label": "$350 CA per month",
+      "value": "$350 CA per month"
+    },
+    {
+      "key": "donation-4-200-ca-per-year",
+      "label": "$4,200 CA per year",
+      "value": "$4,200 CA per year"
+    },
+    {
+      "key": "donation-all-program-amounts-include-400-ca-per-month",
+      "label": "All program amounts include $400 CA per month for boda-boda transportation expen",
+      "value": "All program amounts include $400 CA per month for boda-boda transportation expenses of volunteer teachers to and from CHC."
+    },
+    {
+      "key": "donation-united-states",
+      "label": "United States",
+      "value": "United States"
+    },
+    {
+      "key": "donation-click-here-for-us-based-donations",
+      "label": "Click here for US-based donations",
+      "value": "Click here for US-based donations"
+    },
+    {
+      "key": "donation-donations-from-the-usa",
+      "label": "Donations from the USA",
+      "value": "Donations from the USA"
+    },
+    {
+      "key": "donation-christ-s-hands-centre-society-usa-inc-is",
+      "label": "Christ’s Hands Centre Society – USA, Inc. is a Non-Profit Organization incorpora",
+      "value": "Christ’s Hands Centre Society – USA, Inc. is a Non-Profit Organization incorporated in Texas"
+    },
+    {
+      "key": "donation-irs-tax-deduction-through-lovem-ministries",
+      "label": "IRS Tax-Deduction through LOVEM Ministries",
+      "value": "IRS Tax-Deduction through LOVEM Ministries"
+    },
+    {
+      "key": "donation-501-c-3-registered-charity",
+      "label": "501(c)(3) Registered Charity",
+      "value": "501(c)(3) Registered Charity"
+    },
+    {
+      "key": "donation-lovem-ministries-has-accepted-christ-s-hands-centre",
+      "label": "LOVEM Ministries has accepted Christ’s Hands Centre (CHC) as one of its ministri",
+      "value": "LOVEM Ministries has accepted Christ’s Hands Centre (CHC) as one of its ministries and extends IRS tax deduction to CHC under its 501(c)(3) umbrella."
+    },
+    {
+      "key": "donation-usa-based-donations-can-be-made-by-online",
+      "label": "USA-based donations can be made by online Zelle transfer or postal mail via chec",
+      "value": "USA-based donations can be made by online Zelle transfer or postal mail via check (both have 0% fee deducted), or by credit card via PayPal (2.2% deducted), but not via CanadaHelps."
+    },
+    {
+      "key": "donation-donate-online-via-paypal",
+      "label": "Donate Online via PayPal",
+      "value": "Donate Online via PayPal"
+    },
+    {
+      "key": "donation-2-2-fee-deducted",
+      "label": "2.2% fee deducted",
+      "value": "2.2% fee deducted"
+    },
+    {
+      "key": "donation-donate-by-zelle",
+      "label": "Donate by Zelle",
+      "value": "Donate by Zelle"
+    },
+    {
+      "key": "donation-donate-by-check",
+      "label": "Donate by Check",
+      "value": "Donate by Check"
+    },
+    {
+      "key": "donation-15-us-per-month",
+      "label": "$15 US per month",
+      "value": "$15 US per month"
+    },
+    {
+      "key": "donation-180-us-per-year",
+      "label": "$180 US per year",
+      "value": "$180 US per year"
+    },
+    {
+      "key": "donation-250-us-per-month",
+      "label": "$250 US per month",
+      "value": "$250 US per month"
+    },
+    {
+      "key": "donation-3-000-us-per-year",
+      "label": "$3,000 US per year",
+      "value": "$3,000 US per year"
+    },
+    {
+      "key": "donation-program-amounts-include-300-us-per-month-for",
+      "label": "Program amounts include $300 US per month for boda-boda transportation expenses ",
+      "value": "Program amounts include $300 US per month for boda-boda transportation expenses of volunteer teachers to and from CHC."
+    },
+    {
+      "key": "giving-trusted-stewardship",
+      "label": "Trusted stewardship",
+      "value": "Trusted stewardship"
+    },
+    {
+      "key": "giving-christ-s-hands-centre-society-is-a-cra",
+      "label": "Christ’s Hands Centre Society is a CRA-registered Canadian charity. Every dollar",
+      "value": "Christ’s Hands Centre Society is a CRA-registered Canadian charity. Every dollar is directed to vocational skills training, nutrition, childcare, and community support, with full transparency and accountability."
+    },
+    {
+      "key": "giving-seamless-process",
+      "label": "Seamless process",
+      "value": "Seamless process"
+    },
+    {
+      "key": "giving-our-team-works-directly-with-your-daf-sponsor",
+      "label": "Our team works directly with your DAF sponsor to make the grant process as smoot",
+      "value": "Our team works directly with your DAF sponsor to make the grant process as smooth as possible. Most grants can be completed in just a few steps."
+    },
+    {
+      "key": "giving-lasting-impact",
+      "label": "Lasting impact",
+      "value": "Lasting impact"
+    },
+    {
+      "key": "giving-your-grant-empowers-vulnerable-women-and-youth-with",
+      "label": "Your grant empowers vulnerable women and youth with market-relevant skills and w",
+      "value": "Your grant empowers vulnerable women and youth with market-relevant skills and whole-family support — creating self-reliance that extends across generations and communities."
+    },
+    {
+      "key": "giving-can-i-recommend-a-grant-to-a-specific",
+      "label": "Can I recommend a grant to a specific program at Christ’s Hands Centre?",
+      "value": "Can I recommend a grant to a specific program at Christ’s Hands Centre?"
+    },
+    {
+      "key": "giving-yes-you-are-welcome-to-designate-your-grant",
+      "label": "Yes. You are welcome to designate your grant toward a specific program such as v",
+      "value": "Yes. You are welcome to designate your grant toward a specific program such as vocational training, meals and nutrition, childcare and early education, psychosocial support, or general operations. Please mention your preference when you notify us, and we will do our best to honour it."
+    },
+    {
+      "key": "giving-will-i-receive-a-tax-receipt-for-my",
+      "label": "Will I receive a tax receipt for my DAF grant?",
+      "value": "Will I receive a tax receipt for my DAF grant?"
+    },
+    {
+      "key": "giving-tax-receipts-for-daf-grants-are-issued-by",
+      "label": "Tax receipts for DAF grants are issued by your DAF sponsor, not by Christ’s Hand",
+      "value": "Tax receipts for DAF grants are issued by your DAF sponsor, not by Christ’s Hands Centre Society. Please check with your sponsoring organization regarding receipting. We will send an acknowledgement letter confirming receipt of the grant."
+    },
+    {
+      "key": "giving-how-long-does-it-take-for-my-grant",
+      "label": "How long does it take for my grant to reach Christ’s Hands Centre?",
+      "value": "How long does it take for my grant to reach Christ’s Hands Centre?"
+    },
+    {
+      "key": "giving-processing-times-vary-by-daf-sponsor-most-grants",
+      "label": "Processing times vary by DAF sponsor — most grants arrive within 2–4 weeks. Noti",
+      "value": "Processing times vary by DAF sponsor — most grants arrive within 2–4 weeks. Notifying us after you submit your recommendation helps us track and acknowledge the gift promptly."
+    },
+    {
+      "key": "giving-can-u-s-based-daf-holders-give-to",
+      "label": "Can U.S.-based DAF holders give to Christ’s Hands Centre?",
+      "value": "Can U.S.-based DAF holders give to Christ’s Hands Centre?"
+    },
+    {
+      "key": "giving-christ-s-hands-centre-society-is-a-canadian",
+      "label": "Christ’s Hands Centre Society is a Canadian charity, and some U.S. DAF sponsors ",
+      "value": "Christ’s Hands Centre Society is a Canadian charity, and some U.S. DAF sponsors can make international grants. Please check with your DAF sponsor about its cross-border giving policies. Fidelity Charitable, Schwab Charitable, and National Christian Foundation may be useful starting points."
+    },
+    {
+      "key": "giving-can-i-set-up-a-recurring-annual-grant",
+      "label": "Can I set up a recurring annual grant from my DAF?",
+      "value": "Can I set up a recurring annual grant from my DAF?"
+    },
+    {
+      "key": "giving-yes-many-daf-sponsors-offer-the-option-to",
+      "label": "Yes. Many DAF sponsors offer the option to schedule recurring grant recommendati",
+      "value": "Yes. Many DAF sponsors offer the option to schedule recurring grant recommendations. Simply set Christ’s Hands Centre Society as a recurring beneficiary through your DAF account, or contact us to discuss how to set this up."
+    },
+    {
+      "key": "giving-eternal-impact",
+      "label": "Eternal impact",
+      "value": "Eternal impact"
+    },
+    {
+      "key": "giving-a-gift-in-your-will-plants-seeds-of",
+      "label": "A gift in your will plants seeds of hope that grow long after your lifetime — em",
+      "value": "A gift in your will plants seeds of hope that grow long after your lifetime — empowering vulnerable women and youth and strengthening families in Uganda."
+    },
+    {
+      "key": "giving-tax-wise-giving",
+      "label": "Tax-wise giving",
+      "value": "Tax-wise giving"
+    },
+    {
+      "key": "giving-gifts-through-your-estate-including-rrsps-rrifs-and",
+      "label": "Gifts through your estate — including RRSPs, RRIFs, and life insurance — can sig",
+      "value": "Gifts through your estate — including RRSPs, RRIFs, and life insurance — can significantly reduce the tax burden on your estate while maximizing your charitable impact."
+    },
+    {
+      "key": "giving-your-wishes-honoured",
+      "label": "Your wishes honoured",
+      "value": "Your wishes honoured"
+    },
+    {
+      "key": "giving-christ-s-hands-centre-works-with-your-family",
+      "label": "Christ’s Hands Centre works with your family and advisors to ensure your gift is",
+      "value": "Christ’s Hands Centre works with your family and advisors to ensure your gift is directed exactly as you intend — with full transparency and grateful stewardship."
+    },
+    {
+      "key": "giving-will-bequest",
+      "label": "Will / bequest",
+      "value": "Will / bequest"
+    },
+    {
+      "key": "giving-the-simplest-and-most-common-form-of-legacy",
+      "label": "The simplest and most common form of legacy giving. You can leave a specific dol",
+      "value": "The simplest and most common form of legacy giving. You can leave a specific dollar amount, a percentage of your estate, or the residual remainder after other bequests are fulfilled. Your gift can be unrestricted or directed to a specific program."
+    },
+    {
+      "key": "giving-rrsp-rrif-beneficiary-designation",
+      "label": "RRSP / RRIF beneficiary designation",
+      "value": "RRSP / RRIF beneficiary designation"
+    },
+    {
+      "key": "giving-name-christ-s-hands-centre-society-as-the",
+      "label": "Name Christ’s Hands Centre Society as the direct beneficiary of your registered ",
+      "value": "Name Christ’s Hands Centre Society as the direct beneficiary of your registered retirement savings or income fund. This bypasses probate and the resulting charitable tax credit can offset income taxes otherwise owed by your estate."
+    },
+    {
+      "key": "giving-life-insurance-policy",
+      "label": "Life insurance policy",
+      "value": "Life insurance policy"
+    },
+    {
+      "key": "giving-you-can-designate-christ-s-hands-centre-society",
+      "label": "You can designate Christ’s Hands Centre Society as beneficiary or owner of an ex",
+      "value": "You can designate Christ’s Hands Centre Society as beneficiary or owner of an existing or new life insurance policy. Naming the charity as owner of a policy may allow you to claim annual premium payments as charitable donations during your lifetime."
+    },
+    {
+      "key": "giving-stocks-real-estate-other-assets",
+      "label": "Stocks, real estate & other assets",
+      "value": "Stocks, real estate & other assets"
+    },
+    {
+      "key": "giving-gifts-of-appreciated-securities-real-property-or-other",
+      "label": "Gifts of appreciated securities, real property, or other assets can be structure",
+      "value": "Gifts of appreciated securities, real property, or other assets can be structured through your will or living trust. Donating appreciated assets directly often eliminates capital gains tax while providing a donation credit for the full market value."
+    },
+    {
+      "key": "giving-give-through-your-donor-advised-fund",
+      "label": "Give through your donor advised fund",
+      "value": "Give through your donor advised fund"
+    },
+    {
+      "key": "giving-recommend-a-grant-with-no-processing-fee-as",
+      "label": "Recommend a grant with no processing fee, as a one-time gift or a recurring annu",
+      "value": "Recommend a grant with no processing fee, as a one-time gift or a recurring annual disbursement, to a CRA-registered Canadian charity. CRA Charity #79734 2367 RR0001."
+    },
+    {
+      "key": "giving-show-how-to-give-through-your-daf",
+      "label": "SHOW HOW TO GIVE THROUGH YOUR DAF",
+      "value": "SHOW HOW TO GIVE THROUGH YOUR DAF"
+    },
+    {
+      "key": "giving-hide-how-to-give-through-your-daf",
+      "label": "HIDE HOW TO GIVE THROUGH YOUR DAF",
+      "value": "HIDE HOW TO GIVE THROUGH YOUR DAF"
+    },
+    {
+      "key": "giving-how-to-give",
+      "label": "HOW TO GIVE",
+      "value": "HOW TO GIVE"
+    },
+    {
+      "key": "giving-01",
+      "label": "01",
+      "value": "01"
+    },
+    {
+      "key": "giving-recommend-a-grant-using-our-charity-details",
+      "label": "Recommend a grant using our charity details",
+      "value": "Recommend a grant using our charity details"
+    },
+    {
+      "key": "giving-log-in-to-your-daf-account-or-call",
+      "label": "Log in to your DAF account or call your sponsoring organization and initiate a g",
+      "value": "Log in to your DAF account or call your sponsoring organization and initiate a grant recommendation to Christ’s Hands Centre Society, using the following information to complete the recommendation form:"
+    },
+    {
+      "key": "giving-registered-charity-name",
+      "label": "Registered charity name",
+      "value": "Registered charity name"
+    },
+    {
+      "key": "giving-christ-s-hands-centre-society",
+      "label": "Christ’s Hands Centre Society",
+      "value": "Christ’s Hands Centre Society"
+    },
+    {
+      "key": "giving-cra-charity-registration-number",
+      "label": "CRA charity registration number",
+      "value": "CRA charity registration number"
+    },
+    {
+      "key": "giving-79734-2367-rr0001",
+      "label": "79734 2367 RR0001",
+      "value": "79734 2367 RR0001"
+    },
+    {
+      "key": "giving-mailing-address",
+      "label": "Mailing address",
+      "value": "Mailing address"
+    },
+    {
+      "key": "giving-11353-peregrine-place-sidney-bc-v8l-5s3-canada",
+      "label": "11353 Peregrine Place, Sidney, BC V8L 5S3, Canada",
+      "value": "11353 Peregrine Place, Sidney, BC V8L 5S3, Canada"
+    },
+    {
+      "key": "giving-contact-email",
+      "label": "Contact email",
+      "value": "Contact email"
+    },
+    {
+      "key": "giving-info-christshandscentre-org",
+      "label": "info@christshandscentre.org",
+      "value": "info@christshandscentre.org"
+    },
+    {
+      "key": "giving-02",
+      "label": "02",
+      "value": "02"
+    },
+    {
+      "key": "giving-notify-christ-s-hands-centre-of-your-gift",
+      "label": "Notify Christ’s Hands Centre of your gift",
+      "value": "Notify Christ’s Hands Centre of your gift"
+    },
+    {
+      "key": "giving-once-you-ve-submitted-your-grant-recommendation-please",
+      "label": "Once you’ve submitted your grant recommendation, please let us know so we can ac",
+      "value": "Once you’ve submitted your grant recommendation, please let us know so we can acknowledge your generosity and keep you updated on the impact of your gift."
+    },
+    {
+      "key": "giving-faqs-helpful-tips",
+      "label": "FAQS & HELPFUL TIPS",
+      "value": "FAQS & HELPFUL TIPS"
+    },
+    {
+      "key": "giving-ready-to-give",
+      "label": "READY TO GIVE?",
+      "value": "READY TO GIVE?"
+    },
+    {
+      "key": "giving-questions-about-giving-through-your-daf",
+      "label": "Questions about giving through your DAF?",
+      "value": "Questions about giving through your DAF?"
+    },
+    {
+      "key": "giving-our-team-is-happy-to-assist-you-and",
+      "label": "Our team is happy to assist you and coordinate directly with your DAF sponsor.",
+      "value": "Our team is happy to assist you and coordinate directly with your DAF sponsor."
+    },
+    {
+      "key": "giving-ways-to-give-legacy-giving",
+      "label": "WAYS TO GIVE · LEGACY GIVING",
+      "value": "WAYS TO GIVE · LEGACY GIVING"
+    },
+    {
+      "key": "giving-a-gift-that-endures-beyond-your-lifetime",
+      "label": "A gift that endures beyond your lifetime…",
+      "value": "A gift that endures beyond your lifetime…"
+    },
+    {
+      "key": "giving-leave-a-bequest-in-your-will-to-empower",
+      "label": "Leave a bequest in your will to empower vulnerable women and youth, or name Chri",
+      "value": "Leave a bequest in your will to empower vulnerable women and youth, or name Christ’s Hands Centre Society as beneficiary of your RRSP, RRIF, or life insurance. CRA Charity #79734 2367 RR0001."
+    },
+    {
+      "key": "giving-show-legacy-giving-options",
+      "label": "SHOW LEGACY GIVING OPTIONS",
+      "value": "SHOW LEGACY GIVING OPTIONS"
+    },
+    {
+      "key": "giving-hide-legacy-giving-options",
+      "label": "HIDE LEGACY GIVING OPTIONS",
+      "value": "HIDE LEGACY GIVING OPTIONS"
+    },
+    {
+      "key": "giving-ways-to-leave-a-legacy",
+      "label": "WAYS TO LEAVE A LEGACY",
+      "value": "WAYS TO LEAVE A LEGACY"
+    },
+    {
+      "key": "giving-getting-started",
+      "label": "GETTING STARTED",
+      "value": "GETTING STARTED"
+    },
+    {
+      "key": "giving-consult-your-lawyer-or-notary",
+      "label": "Consult your lawyer or notary",
+      "value": "Consult your lawyer or notary"
+    },
+    {
+      "key": "giving-we-encourage-you-to-work-with-a-qualified",
+      "label": "We encourage you to work with a qualified lawyer or estate planner to ensure you",
+      "value": "We encourage you to work with a qualified lawyer or estate planner to ensure your legacy gift is structured in the way that best serves your family and your charitable intentions. Your advisor can incorporate Christ’s Hands Centre Society into your will, beneficiary designations, or trust documents."
+    },
+    {
+      "key": "giving-when-updating-your-will-provide-your-lawyer-with",
+      "label": "When updating your will, provide your lawyer with our full legal name and charit",
+      "value": "When updating your will, provide your lawyer with our full legal name and charity registration number (see Sample Language below) to ensure accuracy."
+    },
+    {
+      "key": "giving-let-us-know-about-your-gift",
+      "label": "Let us know about your gift",
+      "value": "Let us know about your gift"
+    },
+    {
+      "key": "giving-while-entirely-optional-notifying-us-of-your-intention",
+      "label": "While entirely optional, notifying us of your intention allows Christ’s Hands Ce",
+      "value": "While entirely optional, notifying us of your intention allows Christ’s Hands Centre to thank you, keep you updated on the programs your gift will support, and ensure your wishes are on record. Your decision will be held in complete confidence."
+    },
+    {
+      "key": "giving-sample-bequest-language",
+      "label": "SAMPLE BEQUEST LANGUAGE",
+      "value": "SAMPLE BEQUEST LANGUAGE"
+    },
+    {
+      "key": "giving-your-lawyer-may-use-wording-similar-to-the",
+      "label": "Your lawyer may use wording similar to the following when preparing your will. P",
+      "value": "Your lawyer may use wording similar to the following when preparing your will. Please share these examples with your estate planner and adapt them as appropriate."
+    },
+    {
+      "key": "giving-specific-dollar-amount",
+      "label": "SPECIFIC DOLLAR AMOUNT",
+      "value": "SPECIFIC DOLLAR AMOUNT"
+    },
+    {
+      "key": "giving-i-give-to-christ-s-hands-centre-society",
+      "label": "“I give to Christ’s Hands Centre Society (CRA Charity Registration #79734 2367 R",
+      "value": "“I give to Christ’s Hands Centre Society (CRA Charity Registration #79734 2367 RR0001), 11353 Peregrine Place, Sidney, BC V8L 5S3, Canada, the sum of $________ to be used for its general charitable purposes [or: for the specific purpose of ________].”"
+    },
+    {
+      "key": "giving-percentage-of-estate",
+      "label": "PERCENTAGE OF ESTATE",
+      "value": "PERCENTAGE OF ESTATE"
+    },
+    {
+      "key": "giving-residual-bequest",
+      "label": "RESIDUAL BEQUEST",
+      "value": "RESIDUAL BEQUEST"
+    },
+    {
+      "key": "giving-i-give-the-residue-of-my-estate-or",
+      "label": "“I give the residue of my estate (or ________ percent thereof) to Christ’s Hands",
+      "value": "“I give the residue of my estate (or ________ percent thereof) to Christ’s Hands Centre Society (CRA Charity Registration #79734 2367 RR0001), to be used at the discretion of its board for its general charitable purposes.”"
+    },
+    {
+      "key": "giving-plan-your-legacy-today",
+      "label": "PLAN YOUR LEGACY TODAY",
+      "value": "PLAN YOUR LEGACY TODAY"
+    },
+    {
+      "key": "giving-questions-about-legacy-giving",
+      "label": "Questions about legacy giving?",
+      "value": "Questions about legacy giving?"
+    },
+    {
+      "key": "giving-our-team-is-happy-to-speak-with-you",
+      "label": "Our team is happy to speak with you in confidence and help connect you with the ",
+      "value": "Our team is happy to speak with you in confidence and help connect you with the right advisors for your situation."
+    }
+  ],
+  "contact": [
+    {
+      "key": "direct-contact",
+      "label": "Direct contact",
+      "value": "Direct contact"
+    },
+    {
+      "key": "email",
+      "label": "Email",
+      "value": "Email"
+    },
+    {
+      "key": "info-christshandscentre-org",
+      "label": "info@christshandscentre.org",
+      "value": "info@christshandscentre.org"
+    },
+    {
+      "key": "organization",
+      "label": "Organization",
+      "value": "Organization"
+    },
+    {
+      "key": "christ-s-hands-centre-society",
+      "label": "Christ’s Hands Centre Society",
+      "value": "Christ’s Hands Centre Society"
+    },
+    {
+      "key": "registration",
+      "label": "Registration",
+      "value": "Registration"
+    },
+    {
+      "key": "charity-registration-no-79734-2367-rr0001",
+      "label": "Charity registration No: 79734 2367 RR0001",
+      "value": "Charity registration No: 79734 2367 RR0001"
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "value": "Address"
+    },
+    {
+      "key": "kasangati-uganda",
+      "label": "Kasangati, Uganda",
+      "value": "Kasangati, Uganda"
+    },
+    {
+      "key": "telephone",
+      "label": "Telephone",
+      "value": "Telephone"
+    },
+    {
+      "key": "256-704-801-045",
+      "label": "+256 704 801 045",
+      "value": "+256 704 801 045"
+    },
+    {
+      "key": "email-2",
+      "label": "Email",
+      "value": "Email"
+    },
+    {
+      "key": "info-christshandscentre-org-2",
+      "label": "info@christshandscentre.org",
+      "value": "info@christshandscentre.org"
+    },
+    {
+      "key": "sponsor-a-mother-while-we-talk",
+      "label": "Sponsor a mother while we talk.",
+      "value": "Sponsor a mother while we talk."
+    },
+    {
+      "key": "ca-25-month-helps-one-mother-complete",
+      "label": "CA$25/month helps one mother complete a vocational training program.",
+      "value": "CA$25/month helps one mother complete a vocational training program."
+    },
+    {
+      "key": "donate",
+      "label": "Donate",
+      "value": "Donate"
+    },
+    {
+      "key": "partner-with-us",
+      "label": "Partner with us",
+      "value": "Partner with us"
+    }
+  ],
+  "terms-of-service": [
+    {
+      "key": "christ-s-hands-centre-society",
+      "label": "Christ’s Hands Centre Society",
+      "value": "Christ’s Hands Centre Society"
+    },
+    {
+      "key": "charity-registration-no-79734-2367-rr0001",
+      "label": "Charity registration No: 79734 2367 RR0001",
+      "value": "Charity registration No: 79734 2367 RR0001"
+    }
+  ]
+}

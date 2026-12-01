@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { CalendarBlank, MagnifyingGlass, User } from "@phosphor-icons/react/dist/ssr";
-import Header from "@/components/Header";
+import Header from "@/components/SiteHeader";
 import Footer from "@/components/Footer";
 import PostBody from "@/components/PostBody";
 import { getPost, getPosts, getPostSlugs } from "@/lib/sanity";
